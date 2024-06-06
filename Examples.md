@@ -1,4 +1,4 @@
 # Examples
 
-* [Find User Id](FindUserId)
-* [Another Assign](AnotherAssign)
+* [Find User Id](Find-User-Id)
+* [Another Assign](Another-Assign)

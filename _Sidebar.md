@@ -1,3 +1,4 @@
 * [Home](Home)
-* [Controls](Controls)
+* [HowTos](HowTos)
 * [Examples](Examples)
+* [Controls](Controls)
