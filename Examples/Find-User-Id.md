@@ -18,7 +18,7 @@ var FindUserId = (function () {
 })();
 ```
 2. Drag and Drop controls to Dataverse Dialog Builder as the picture below\
-![00](../../images/Examples/1/00.png)
+![00](../wiki/images/Examples/1/00.png)
 
 |#|Control|Properties
 |:-|:-|:-
