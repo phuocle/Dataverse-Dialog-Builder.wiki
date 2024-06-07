@@ -19,7 +19,7 @@ var FindUserId = (function () {
 ```
 2. Drag and drop controls to Dataverse Dialog Builder as the picture below
 
-![00](./images/examples/1/00.png)
+![00](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/00.png)
 
 
 |#|Control|Properties
