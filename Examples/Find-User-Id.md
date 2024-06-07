@@ -113,6 +113,10 @@ var FindUserId = (function () {
 
 ![dialog](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/dialog.png)
 
-5. ```result``` object after user click the ```Close``` button
+5. When user click the ```Find``` button
+
+![dialog2](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/dialog2.png)
+
+6. ```result``` object after user click the ```Close``` button
 
 ![result](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/result.png)
