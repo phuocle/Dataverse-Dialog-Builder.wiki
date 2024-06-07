@@ -1,26 +1,27 @@
 1. Create ```JavaScript``` file and upload to your Dataverse environment
 ```js
+"use strict";
 var FindUserId = (function () {
+    "use strict";
     async function OnOpen(executionContext) {
     }
     async function OnLoad(executionContext) {
     }
-    async function OnClickOk(executionContext) {
+    async function OnClickFind(executionContext) {
     }
-    async function OnClickCancel(executionContext) {
+    async function OnClickClose(executionContext) {
     }
     return {
         OnOpen,
         OnLoad,
-        OnClickOk,
-        OnClickCancel
+        OnClickFind,
+        OnClickClose
     }
 })();
 ```
 2. Drag and drop controls to Dataverse Dialog Builder as the picture below
 
 ![00](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/00.png)
-
 
 |#|Control|Properties
 |:-|:-|:-
@@ -38,3 +39,78 @@ var FindUserId = (function () {
 |12|Textbox|![12](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/12.png)
 |13|Button|![13](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/13.png)
 |14|Button|![14](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/14.png)
+
+3. Update ```JavaScript``` code
+```js
+"use strict";
+var FindUserId = (function () {
+    "use strict";
+    async function OnOpen(executionContext) {
+        const options = {
+            position: 1,
+            width: 600,
+            height: 270
+        };
+        const { userName } = Xrm.Utility.getGlobalContext().userSettings;
+        const params = {
+            pl_input_user_name: userName
+        };
+        const result = await Xrm.Navigation.openDialog("pl_find_user_id", options, params);
+        if (result?.parameters?.pl_output_user_id?.length > 0) {
+            //working task with the user id you found ...
+        }
+    }
+    async function OnLoad(executionContext) {
+        const formContext = executionContext.getFormContext();
+        const pl_input_user_name = formContext.getAttribute("pl_input_user_name").getValue();
+        formContext.getAttribute("pl_textbox_user_name").setValue(pl_input_user_name);
+    }
+    async function OnClickFind(executionContext) {
+        const formContext = executionContext.getFormContext();
+        const userName = formContext.getAttribute("pl_textbox_user_name").getValue();
+        const fetchData = {
+            fullname: userName
+        };
+        let fetchXml = `
+<fetch version='1.0' output-format='xml-platform' mapping='logical' distinct='false'>
+  <entity name='systemuser'>
+    <attribute name='systemuserid'/>
+    <filter type='and'>
+      <condition attribute='fullname' operator='eq' value='${fetchData.fullname}'/>
+    </filter>
+  </entity>
+</fetch>
+`;
+        fetchXml = "?fetchXml=" + encodeURIComponent(fetchXml);
+        Xrm.Utility.showProgressIndicator("Processing ...");
+        const response = await Xrm.WebApi.retrieveMultipleRecords("systemuser", fetchXml);
+        Xrm.Utility.closeProgressIndicator();
+        if (response.entities.length === 1) {
+            const entity = response.entities[0];
+            userId = entity.systemuserid;
+            formContext.getAttribute("pl_textbox_user_id").setValue(userId.toUpperCase());
+            formContext.getAttribute("pl_output_user_id").setValue(userId.toUpperCase());
+        }
+        else {
+            formContext.getAttribute("pl_textbox_user_id").setValue(null);
+            formContext.getAttribute("pl_output_user_id").setValue(null);
+        }
+    }
+    async function OnClickClose(executionContext) {
+        const formContext = executionContext.getFormContext();
+        formContext.ui.close();
+    }
+    return {
+        OnOpen,
+        OnLoad,
+        OnClickFind,
+        OnClickClose
+    }
+})();
+```
+
+4. ```Dialog``` built by ```Dataverse Dialog Builder```
+[dialog](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/dialog.png)
+
+5. ```result``` object after user click the ```Close``` button
+[result](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/result.png)
