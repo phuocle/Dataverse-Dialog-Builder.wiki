@@ -19,7 +19,8 @@ var FindUserId = (function () {
     }
 })();
 ```
-2. Drag and drop controls to Dataverse Dialog Builder as the picture below\
+2. Drag and drop controls to Dataverse Dialog Builder as the picture below
+
 ![00](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/00.png)
 
 |#|Control|Properties
@@ -108,8 +109,10 @@ var FindUserId = (function () {
 })();
 ```
 
-4. ```Dialog``` built by ```Dataverse Dialog Builder```\
+4. ```Dialog``` built by ```Dataverse Dialog Builder```
+
 ![dialog](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/dialog.png)
 
-5. ```result``` object after user click the ```Close``` button\
+5. ```result``` object after user click the ```Close``` button
+
 ![result](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/result.png)
