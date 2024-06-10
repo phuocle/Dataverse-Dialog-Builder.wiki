@@ -126,4 +126,10 @@ var FindUserId = (function () {
 
 ![result](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/result.png)
 
-### 8. Check solution [DataverseDialogBuilder.Examples.sln](https://github.com/phuocle/DataverseDialogBuilder/DataverseDialogBuilder.Examples) to see the final code
+### 8. Add ```Dialog``` to your solution
+
+[solution1](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/solution1.png)
+
+[solution2](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/solution2.png)
+
+### 9. Check solution [DataverseDialogBuilder.Examples.sln](https://github.com/phuocle/DataverseDialogBuilder/DataverseDialogBuilder.Examples) to see the final code
