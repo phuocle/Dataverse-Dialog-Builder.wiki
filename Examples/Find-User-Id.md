@@ -57,7 +57,7 @@ var FindUserId = (function () {
         };
         const result = await Xrm.Navigation.openDialog("pl_find_user_id", options, params);
         if (result?.parameters?.pl_output_user_id?.length > 0) {
-            //working task with the user id you found ...
+            //continue working with the user id you found ...
         }
     }
     async function OnLoad(executionContext) {
@@ -109,19 +109,19 @@ var FindUserId = (function () {
 })();
 ```
 
-4. Explain some code
-* You used ```Xrm.Navigation.openDialog``` to open the dialog with logical name ```pl_find_user_id``` that you already define in [Metadata](Metadata) (```number 1```)
+4. Explain code
+* You used ```Xrm.Navigation.openDialog``` to open the dialog with logical name ```pl_find_user_id``` that you already define in ```Metadata number 1```
 * All your knowledge of ```JavaScript``` remains the same as what you're already familiar with develop ```Main``` form
 * Make sure you check the syntax [openDialog](openDialog) for more information
 
-5. When you open` ```Dialog``` built by ```Dataverse Dialog Builder```
+5. The picture below show when you open ```Dialog``` built by ```Dataverse Dialog Builder```
 
 ![dialog](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/dialog.png)
 
-6. When user click the ```Find``` button. The code ```FindUserId.OnClickFind``` execute by your define [Event](Event) (````number 5```)
+6. And, when user click the ```Find``` button. The code ```FindUserId.OnClickFind``` execute by your define``` Event number 5```)
 
 ![dialog2](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/dialog2.png)
 
-7. ```result``` object after user click the ```Close``` button. The code ```FindUserId.OnClickClose``` execute by your define [Event](Event) (```number 6```)
+7. Finally, the ```result``` object after user click the ```Close``` button. The code ```FindUserId.OnClickClose``` execute by your define ```Event number 6```)
 
 ![result](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/result.png)
