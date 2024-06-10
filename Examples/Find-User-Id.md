@@ -112,29 +112,28 @@ var FindUserId = (function () {
 ```
 
 ### 4. Explain code
-* You used ```Xrm.Navigation.openDialog``` to open the dialog with logical name ```pl_find_user_id``` that you already define in ```Metadata number 1```
+* You used [Xrm.Navigation.openDialog(...)](openDialog) to open the dialog with logical name ```pl_find_user_id``` that you already define in ```Metadata number 1```
 * All your knowledge of ```JavaScript``` remains the same as what you're already familiar with develop ```Main``` form
-* Make sure you check the syntax [openDialog](openDialog) for more information
 
-### 5. The picture below show when you open ```Dialog``` built by ```Dataverse Dialog Builder```
+### 5. The picture below show when you open ```Dialog```
 
 ![dialog](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/dialog.png)
 
-### 6. And, when user click the ```Find``` button. The code ```FindUserId.OnClickFind``` execute by your define``` Event number 5```)
+### 6. When user click the ```Find``` button. The code ```FindUserId.OnClickFind``` execute by your define``` Event number 5```)
 
 ![dialog2](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/dialog2.png)
 
-### 7. Finally, the ```result``` object after user click the ```Close``` button. The code ```FindUserId.OnClickClose``` execute by your define ```Event number 6```)
+### 7. The ```result``` object return after user click the ```Close``` button. The code ```FindUserId.OnClickClose``` execute by your define ```Event number 6```)
 
 ![result](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/result.png)
 
-### 8. Add ```Dialog``` to your solution and ready to deploy to another environment
+### 8. And, you add ```Dialog``` to your solution that ready to deploy to another environment
 
 ![solution1](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/solution1.png)
 
 ![solution2](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/solution2.png)
 
-### 9. Check solution [DataverseDialogBuilder.Examples.sln](https://github.com/phuocle/DataverseDialogBuilder/DataverseDialogBuilder.Examples) to see the final code and [{6ddd87bc-7f24-ef11-840b-00224856e701}.xml](https://github.com/phuocle/DataverseDialogBuilder/DataverseDialogBuilder.Examples/DataverseDialogBuilder.Examples.SolutionPackager/DataverseDialogBuilderExamples/Both/Dialogs/{6ddd87bc-7f24-ef11-840b-00224856e701}.xml) to see ```Dataverse Dialog Builder``` generated ```FormXml```
+### 9. Refs solution [DataverseDialogBuilder.Examples.sln](https://github.com/phuocle/DataverseDialogBuilder/DataverseDialogBuilder.Examples) to see the final code and [{6ddd87bc-7f24-ef11-840b-00224856e701}.xml](https://github.com/phuocle/DataverseDialogBuilder/DataverseDialogBuilder.Examples/DataverseDialogBuilder.Examples.SolutionPackager/DataverseDialogBuilderExamples/Both/Dialogs/{6ddd87bc-7f24-ef11-840b-00224856e701}.xml) to see ```Dataverse Dialog Builder``` generated ```FormXml```
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
