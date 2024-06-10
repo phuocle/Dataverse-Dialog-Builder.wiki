@@ -1,4 +1,4 @@
-1. Create ```JavaScript``` file and upload to your Dataverse environment
+### 1. Create ```JavaScript``` file and upload to your Dataverse environment
 ```js
 "use strict";
 var FindUserId = (function () {
@@ -19,7 +19,7 @@ var FindUserId = (function () {
     }
 })();
 ```
-2. Drag and drop controls to Dataverse Dialog Builder as the picture below
+### 2. Drag and drop controls to Dataverse Dialog Builder as the picture below
 
 ![00](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/00.png)
 
@@ -40,7 +40,7 @@ var FindUserId = (function () {
 |13|[Button](Button)|![13](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/13.png)
 |14|[Button](Button)|![14](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/14.png)
 
-3. Update ```JavaScript``` code
+### 3. Update ```JavaScript``` code
 ```js
 "use strict";
 var FindUserId = (function () {
@@ -109,19 +109,19 @@ var FindUserId = (function () {
 })();
 ```
 
-4. Explain code
+### 4. Explain code
 * You used ```Xrm.Navigation.openDialog``` to open the dialog with logical name ```pl_find_user_id``` that you already define in ```Metadata number 1```
 * All your knowledge of ```JavaScript``` remains the same as what you're already familiar with develop ```Main``` form
 * Make sure you check the syntax [openDialog](openDialog) for more information
 
-5. The picture below show when you open ```Dialog``` built by ```Dataverse Dialog Builder```
+### 5. The picture below show when you open ```Dialog``` built by ```Dataverse Dialog Builder```
 
 ![dialog](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/dialog.png)
 
-6. And, when user click the ```Find``` button. The code ```FindUserId.OnClickFind``` execute by your define``` Event number 5```)
+### 6. And, when user click the ```Find``` button. The code ```FindUserId.OnClickFind``` execute by your define``` Event number 5```)
 
 ![dialog2](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/dialog2.png)
 
-7. Finally, the ```result``` object after user click the ```Close``` button. The code ```FindUserId.OnClickClose``` execute by your define ```Event number 6```)
+### 7. Finally, the ```result``` object after user click the ```Close``` button. The code ```FindUserId.OnClickClose``` execute by your define ```Event number 6```)
 
 ![result](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/result.png)
