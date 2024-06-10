@@ -1,4 +1,4 @@
-### 1. Create ```JavaScript``` file and upload to your Dataverse environment
+### 1. Create a ```JavaScript``` file and upload to your Dataverse environment
 ```js
 "use strict";
 var FindUserId = (function () {
@@ -125,3 +125,5 @@ var FindUserId = (function () {
 ### 7. Finally, the ```result``` object after user click the ```Close``` button. The code ```FindUserId.OnClickClose``` execute by your define ```Event number 6```)
 
 ![result](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/result.png)
+
+### 8. Check solution [DataverseDialogBuilder.Examples.sln](https://github.com/phuocle/DataverseDialogBuilder/DataverseDialogBuilder.Examples) to see the final code
