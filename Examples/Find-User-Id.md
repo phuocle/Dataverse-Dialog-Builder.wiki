@@ -126,7 +126,7 @@ var FindUserId = (function () {
 
 ![result](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/result.png)
 
-### 8. Add ```Dialog``` to your solution
+### 8. Add ```Dialog``` to your solution and ready to deploy to another environment
 
 ![solution1](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/solution1.png)
 
