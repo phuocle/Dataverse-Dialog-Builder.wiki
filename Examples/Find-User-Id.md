@@ -21,7 +21,7 @@ var FindUserId = (function () {
     }
 })();
 ```
-### 2. Drag and drop controls to Dataverse Dialog Builder as the picture below
+### 2. Drag and drop controls to ```Dataverse Dialog Builder``` as the picture below
 
 ![00](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/00.png)
 
@@ -42,7 +42,7 @@ var FindUserId = (function () {
 |13|[Button](Button)|![13](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/13.png)
 |14|[Button](Button)|![14](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/14.png)
 
-### 3. Update ```JavaScript``` code
+### 3. Update your ```JavaScript``` code
 ```js
 "use strict";
 var FindUserId = (function () {
@@ -113,7 +113,7 @@ var FindUserId = (function () {
 
 ### 4. Explain code
 * You used [Xrm.Navigation.openDialog(...)](openDialog) to open the dialog with logical name ```pl_find_user_id``` that you already define in ```Metadata number 1```
-* All your knowledge of ```JavaScript``` remains the same as what you're already familiar with develop ```Main``` form
+* All your knowledge of ```JavaScript``` remains the same as what you're already familiar with develop ```Main```, ```Quick Create``` form
 
 ### 5. The picture below show when you open ```Dialog```
 
@@ -127,7 +127,7 @@ var FindUserId = (function () {
 
 ![result](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/result.png)
 
-### 8. And, you add ```Dialog``` to your solution that ready to deploy to another environment
+### 8. And now, you can add ```Dialog``` to your solution that ready to deploy to another environment
 
 ![solution1](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/solution1.png)
 
