@@ -110,16 +110,18 @@ var FindUserId = (function () {
 ```
 
 4. Explain some code
+* You used ```Xrm.Navigation.openDialog``` to open the dialog with logical name ```pl_find_user_id``` that you already define in [Metadata](Metadata) (```number 1```)
+* All your knowledge of ```JavaScript``` remains the same as what you're already familiar with develop ```Main``` form
+* Make sure you check the syntax [openDialog](openDialog) for more information
 
-
-4. ```Dialog``` built by ```Dataverse Dialog Builder```
+5. When you open` ```Dialog``` built by ```Dataverse Dialog Builder```
 
 ![dialog](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/dialog.png)
 
-5. When user click the ```Find``` button
+6. When user click the ```Find``` button. The code ```FindUserId.OnClickFind``` execute by your define [Event](Event) (````number 5```)
 
 ![dialog2](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/dialog2.png)
 
-6. ```result``` object after user click the ```Close``` button
+7. ```result``` object after user click the ```Close``` button. The code ```FindUserId.OnClickClose``` execute by your define [Event](Event) (```number 6```)
 
 ![result](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/result.png)
