@@ -31,7 +31,7 @@ var FindUserId = (function () {
 |4|Event|![04](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/04.png)
 |5|Event|![05](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/05.png)
 |6|Event|![06](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/06.png)
-|7|Label|![07](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/07.png)
+|7|[Label](Label)|![07](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/07.png)
 |8|Label|![08](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/08.png)
 |9|Tab|![09](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/09.png)
 |10|Section|![10](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/10.png)
@@ -108,6 +108,9 @@ var FindUserId = (function () {
     }
 })();
 ```
+
+4. Explain some code
+
 
 4. ```Dialog``` built by ```Dataverse Dialog Builder```
 
