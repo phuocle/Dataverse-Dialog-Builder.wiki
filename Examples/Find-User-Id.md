@@ -1,3 +1,5 @@
+In this example, we demonstrate how easy it is to build a dialog similar to out-of-the-box (OOB) dialogs using ```Dataverse Dialog Builder```.
+
 ### 1. Create a ```JavaScript``` file and upload to your Dataverse environment
 ```js
 "use strict";

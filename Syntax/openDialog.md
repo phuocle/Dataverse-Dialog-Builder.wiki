@@ -5,7 +5,7 @@ Xrm.Navigation.openDialog(dialogName, dialogOptions, dialogParameters).then(succ
 
 # Parameters
 ## dialogName
-A logical name that you define in the ```Metadata``` control.
+A ```logical name``` that you define in the ```Metadata``` control.
 
 ## dialogOptions
 The dialogOptions object contains the following values.
