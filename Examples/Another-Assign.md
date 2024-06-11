@@ -38,6 +38,32 @@ var AnotherAssign = (function () {
 
 |#|Control|Properties
 |:-|:-|:-
+|1|[Metadata](Metadata)|![01](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/01.png)
+|2|[Event](Event)|![02](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/02.png)
+|3|[Event](Event)|![03](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/03.png)
+|4|[Event](Event)|![04](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/04.png)
+|5|[Event](Event)|![05](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/05.png)
+|6|[Event](Event)|![06](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/06.png)
+|7|[Event](Event)|![07](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/07.png)
+|8|[Event](Event)|![08](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/08.png)
+|9|[Parameter](Parameter)|![09](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/09.png)
+|10|[Parameter](Parameter)|![10](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/10.png)
+|11|[Label](Label)|![11](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/11.png)
+|12|[Label](Label)|![12](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/12.png)
+|13|[Tab](Tab)|![13](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/13.png)
+|14|[Label](Label)|![14](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/14.png)
+|15|[Section](Section)|![15](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/15.png)
+|16|[OptionSet](OptionSet)|![16](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/16.png)
+|17|[Button](Button)|![17](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/17.png)
+|18|[Button](Button)|![18](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/18.png)
+|19|[Button](Button)|![19](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/19.png)
+|20|[Tab](Tab)|![20](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/20.png)
+|21|[Label](Label)|![21](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/21.png)
+|22|[Section](Section)|![22](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/22.png)
+|23|[Lookup](Lookup)|![23](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/23.png)
+|24|[Button](Button)|![24](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/24.png)
+|25|[Button](Button)|![25](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/25.png)
+|26|[Button](Button)|![26](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/26.png)
 
 ### 3. Update your ```JavaScript``` code
 ```js
