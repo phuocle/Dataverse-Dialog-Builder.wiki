@@ -75,9 +75,9 @@ var AnotherAssign = (function () {
             formContext.getControl("pl_label_subheader").setLabel(label.replace('{0}', count === 1 ? `1 record` : `${count} records`));
         }
         function dynamicAddOptionSets() {
-            const control_pl_optionset1 = formContext.getControl("pl_optionset_assign_to");
-            control_pl_optionset1.addOption({ text: 'Me', value: 50000 });
-            control_pl_optionset1.addOption({ text: 'User or Team', value: 50001 });
+            const control_pl_pl_optionset_assign_to = formContext.getControl("pl_optionset_assign_to");
+            control_pl_pl_optionset_assign_to.addOption({ text: 'Me', value: 50000 });
+            control_pl_pl_optionset_assign_to.addOption({ text: 'User or Team', value: 50001 });
             formContext.getAttribute("pl_optionset_assign_to").setValue(50000);
             formContext.getAttribute("pl_optionset_assign_to").addOnChange(pl_optionset_assign_to__addOnChange);
         }
@@ -114,7 +114,7 @@ var AnotherAssign = (function () {
 * You used [formContext.ui.moveTo(...)](moveTo) to navigate between ```tabName``` that you already declare in [Event](Event) parameters.
 * All your knowledge of ```JavaScript``` remains the same as what you're already familiar with develop ```Main```, ```Quick Create``` form.
 
-### 5. The ```result``` object return ```dialog``` closed.
+### 5. The ```result``` object return after dialog closed
 * When user click to the ```Cancel button```, or ```X button```
 ![result](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/result1.png)
 
@@ -124,7 +124,7 @@ var AnotherAssign = (function () {
 * When user click to the ```Assign button```
 ![result](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/result3.png)
 
-### 6. Sure, you need add ```Dialog``` to your solution and ready to deploy to another environment
+### 6. Sure, you need add dialog to your solution and ready to deploy to another environment
 
 ![solution1](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/solution1.png)
 
