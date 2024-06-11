@@ -1,11 +1,11 @@
 In this example, we demonstrate how easy it is to build a dialog similar to out-of-the-box (OOB) dialogs using ```Dataverse Dialog Builder```.
 
 The ```Dialog``` we should build like this\
-![dialog](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/dialog.png)
+![dialog](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/dialog.png)
 
 As depicted in the image, the dialog includes a header, subheader, a user name textbox (which can default to the current user's login), and a read-only textbox displaying the user id (of GUID type). When the user clicks the 'Find' button, the dialog returns the user id, and the 'Close' button closes the dialog.
 
-
+Let's get started building a dialog using ```Dataverse Dialog Builder```.
 
 ### 1. Create a ```JavaScript``` file and upload to your Dataverse environment
 ```js
@@ -30,24 +30,24 @@ var FindUserId = (function () {
 ```
 ### 2. Drag and drop controls to ```Dataverse Dialog Builder``` as the picture below
 
-![00](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/00.png)
+![00](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/00.png)
 
 |#|Control|Properties
 |:-|:-|:-
-|1|[Metadata](Metadata)|![01](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/01.png)
-|2|[Parameter](Parameter)|![02](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/02.png)
-|3|[Parameter](Parameter)|![03](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/03.png)
-|4|[Event](Event)|![04](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/04.png)
-|5|[Event](Event)|![05](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/05.png)
-|6|[Event](Event)|![06](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/06.png)
-|7|[Label](Label)|![07](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/07.png)
-|8|[Label](Label)|![08](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/08.png)
-|9|[Tab](Tab)|![09](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/09.png)
-|10|[Section](Section)|![10](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/10.png)
-|11|[Textbox](Textbox)|![11](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/11.png)
-|12|[Textbox](Textbox)|![12](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/12.png)
-|13|[Button](Button)|![13](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/13.png)
-|14|[Button](Button)|![14](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/14.png)
+|1|[Metadata](Metadata)|![01](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/01.png)
+|2|[Parameter](Parameter)|![02](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/02.png)
+|3|[Parameter](Parameter)|![03](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/03.png)
+|4|[Event](Event)|![04](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/04.png)
+|5|[Event](Event)|![05](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/05.png)
+|6|[Event](Event)|![06](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/06.png)
+|7|[Label](Label)|![07](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/07.png)
+|8|[Label](Label)|![08](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/08.png)
+|9|[Tab](Tab)|![09](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/09.png)
+|10|[Section](Section)|![10](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/10.png)
+|11|[Textbox](Textbox)|![11](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/11.png)
+|12|[Textbox](Textbox)|![12](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/12.png)
+|13|[Button](Button)|![13](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/13.png)
+|14|[Button](Button)|![14](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/14.png)
 
 ### 3. Update your ```JavaScript``` code
 ```js
@@ -124,23 +124,23 @@ var FindUserId = (function () {
 
 ### 5. The picture below show when you open ```Dialog```
 
-![dialog](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/dialog.png)
+![dialog](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/dialog.png)
 
 ### 6. When user click the ```Find``` button. The code ```FindUserId.OnClickFind``` execute by your declare [Event](Event) (```number 5```).
 
-![dialog2](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/dialog2.png)
+![dialog2](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/dialog2.png)
 
 ### 7. The ```result``` object return after user click the ```Close``` button. The code ```FindUserId.OnClickClose``` execute by your declare [Event](Event) (```number 6```).
 
-![result](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/result.png)
+![result](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/result.png)
 
 ### 8. And now, you can add ```Dialog``` to your solution that ready to deploy to another environment
 
-![solution1](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/solution1.png)
+![solution1](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/solution1.png)
 
-![solution2](https://github.com/phuocle/DataverseDialogBuilder/wiki/images/examples/1/solution2.png)
+![solution2](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/solution2.png)
 
-### 9. Refs solution [DataverseDialogBuilder.Examples.sln](https://github.com/phuocle/DataverseDialogBuilder/DataverseDialogBuilder.Examples) to see the final code and [{6ddd87bc-7f24-ef11-840b-00224856e701}.xml](https://github.com/phuocle/DataverseDialogBuilder/DataverseDialogBuilder.Examples/DataverseDialogBuilder.Examples.SolutionPackager/DataverseDialogBuilderExamples/Both/Dialogs/{6ddd87bc-7f24-ef11-840b-00224856e701}.xml) to see ```Dataverse Dialog Builder``` generated ```FormXml```
+### 9. Finally, check ```FormXml``` [{6ddd87bc-7f24-ef11-840b-00224856e701}.xml](https://github.com/phuocle/Dataverse-Dialog-Builder/Dataverse-Dialog-Builder.Examples/Dataverse-Dialog-Builder.Examples.SolutionPackager/Dataverse-Dialog-BuilderExamples/Both/Dialogs/{6ddd87bc-7f24-ef11-840b-00224856e701}.xml)  generated by ```Dataverse Dialog Builder```.
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
