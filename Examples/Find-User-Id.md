@@ -1,6 +1,6 @@
 In this example, we demonstrate how easy it is to build a dialog similar to out-of-the-box (OOB) dialogs using ```Dataverse Dialog Builder```.
 
-The ```Dialog``` we should build like this\
+The ```dialog``` we should build like this\
 ![dialog](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/dialog.png)
 
 As depicted in the image, the dialog includes a header, subheader, a user name textbox (which can default to the current user's login), and a read-only textbox displaying the user id (of GUID type). When the user clicks the 'Find' button, the dialog returns the user id, and the 'Close' button closes the dialog.

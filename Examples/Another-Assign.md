@@ -1,6 +1,6 @@
-After the [first example](Find-User-Id), you already familiar with ```Dataverse Dialog Builder```.  In this example, we demonstrate how you can move between each tab.
+After the [first example](Find-User-Id), you already familiar with ```Dataverse Dialog Builder```.  In this example, we demonstrate how you can move between each tab in dialog.
 
-The ```Dialog``` we should build like this\
+The ```dialog``` we should build like this\
 ![dialog](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/dialog.gif)
 
 * This dialog includes a header, subheader, tab header, and tab footer. On the first tab, you’ll find an optionset control that automatically populates the value ```Me```.
