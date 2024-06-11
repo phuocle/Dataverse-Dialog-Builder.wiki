@@ -30,4 +30,8 @@ var AnotherAssign = (function () {
         OnClickCancel
     }
 })();
+
+### 2. Drag and drop controls to ```Dataverse Dialog Builder``` as the picture below
+
+![00](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/2/00.png)
 ```
