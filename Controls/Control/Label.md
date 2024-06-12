@@ -12,7 +12,7 @@ Render a ```label``` on the ```dialog```
 ![label_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/label_properties.png)
 
 |#|Name|Required?|Type|Description|Note
-|:-|:-|:-|:-|:-|:-
+|:- |:- |:-: |:-: |:- |:-
 1|Type||```Label```|```Dataverse Dialog Builder Label``` control
 2|Logical Name|```x```|```string```|The ```logical name``` of the control
 3|Label||```string```|the text you want to display
