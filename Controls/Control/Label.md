@@ -1,7 +1,7 @@
 Render a label on the ```dialog```
 
 # UI
-![label](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/control/images/label.png)
+![label](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/label.png)
 
 # Draggable
 * [Header](Header)
@@ -9,7 +9,7 @@ Render a label on the ```dialog```
 * [Section](Section)
 
 # Properties
-![label_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/control/images/label_properties.png)
+![label_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/label_properties.png)
 
 |#|Name|Required?|Description|Note
 |:-|:-|:-|:-|:-
@@ -18,4 +18,4 @@ Render a label on the ```dialog```
 3|Label|
 4|Rows|x|
 5|Is Title||```true``` if you want the lable display text bigger, otherwise, ```false``` text display smaller
-6|Visible||```show``` or ```hide``` control when ```dialog``` load|![visible](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/control/images/visible.png)
+6|Visible||```show``` or ```hide``` control when ```dialog``` load|![visible](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/visible.png)
