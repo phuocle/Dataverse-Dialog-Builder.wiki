@@ -1,1 +1,21 @@
-Datetime
+Render a ```datetime``` control on the ```dialog```
+
+# UI
+![datetime](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/datetime.png)
+
+# Draggable
+* [Section](Section)
+
+# Properties
+![datetime_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/datetime_properties.png)
+
+|#|Name|Required?|Type|Description|Note
+|:- |:- |:-: |:-: |:- |:-
+1|Type||```Textbox```|```Dataverse Dialog Builder Textbox``` control
+2|Logical Name|```x```|```string```|The ```logical name``` of the control
+3|Label||```string```|the text you want to display
+4|Type|```x```|```string```|supported ```3``` types of datetime ```Date Time```, ```Date```, ```Time```
+5|Required||```boolean```|```show``` or ```hide``` ```red star```|![required](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/required.png)
+6|Disabled||```boolean```|```lock``` or ```unlock``` button|![disabled](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/disabled.png)
+7|Visible||```boolean```|```show``` or ```hide``` control when ```dialog``` load|![visible](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/visible.png)
+

@@ -1,4 +1,4 @@
-Render a ```label``` on the ```dialog```
+Render a ```label``` control on the ```dialog```
 
 # UI
 ![label](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/label.png)

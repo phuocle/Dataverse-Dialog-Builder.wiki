@@ -1,4 +1,4 @@
-Render a ```texarea``` on the ```dialog```
+Render a ```texarea``` control on the ```dialog```
 
 # UI
 ![textarea](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/textarea.png)
