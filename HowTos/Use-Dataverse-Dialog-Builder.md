@@ -1,1 +1,20 @@
-# Use-Dataverse-Dialog-Builder
+![Dataverse-Dialog-Builder](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/Dataverse-Dialog-Builder.png)
+
+# 1. Properties window
+A properties window of the selected control.
+
+# 2. Toolbars
+* New
+* Open
+* Demo Control
+* Save
+* Preview
+* Show/Hide ```logical name```
+* Show/Hide ```code```
+* About [PhuocLe](https://github.com/phuocle)
+* Github [Dataverse-Dialog-Builder](https://github.com/phuocle/Dataverse-Dialog-Builder)
+
+# 3. Controls
+All controls you can create by ```ataverse Dialog Builder```
+# 4. Form Designer
+Your form designer here.
