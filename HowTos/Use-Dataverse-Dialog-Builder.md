@@ -6,7 +6,7 @@ A properties window of the selected control.
 # 2. Toolbars
 * New
 * Open ```managed``` or ```unmanaged``` dialog
-* [Demo Controls](Controls)
+* [Demo Controls](Demo-Controls)
 * Save
 * Preview
 * Show/Hide ```logical name```
