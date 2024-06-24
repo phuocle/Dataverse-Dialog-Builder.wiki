@@ -11,7 +11,7 @@ Render a ```datetime``` control on the ```dialog```
 
 |#|Name|Required?|Type|Description|Note
 |:- |:- |:-: |:-: |:- |:-
-1|Type||```Textbox```|```Dataverse Dialog Builder Textbox``` control
+1|Type||```DateTime```|```Dataverse Dialog Builder DateTime``` control
 2|Logical Name|```x```|```string```|The ```logical name``` of the control
 3|Label||```string```|the text you want to display
 4|Type|```x```|```string```|supported ```3``` types of datetime ```Date Time```, ```Date```, ```Time```
