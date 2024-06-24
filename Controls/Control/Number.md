@@ -17,7 +17,7 @@ Render a ```number``` control on the ```dialog```
 4|Type|```x```|```string```|supported ```4``` types of number ```Whole Number```, ```Decimal Number```, ```Floating Point Number```, ```Currency```
 5|Min Value|```x```|```int```|Minimum number you can enter
 6|Max Value|```x```|```int```|Maximum number you can enter
-7|Precision|```x```|```int```|How many digit after decial place
+7|Precision|```x```|```int```|how many decimal places
 8|Required||```boolean```|```show``` or ```hide``` ```red star```|![required](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/required.png)
 9|Disabled||```boolean```|```lock``` or ```unlock``` button|![disabled](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/disabled.png)
 10|Visible||```boolean```|```show``` or ```hide``` control when ```dialog``` load|![visible](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/visible.png)
