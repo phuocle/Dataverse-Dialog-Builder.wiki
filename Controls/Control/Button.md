@@ -14,7 +14,7 @@ Render a ```button``` on the ```dialog```
 |:- |:- |:-: |:-: |:- |:-
 1|Type||```Button```|```Dataverse Dialog Builder Button``` control
 2|Logical Name|```x```|```string```|The ```logical name``` of the control
-3|Label||```string```|the text you want to display
-4|Rows|```x```|```int```|how many rows you want ```label``` render
-5|Is Title||```boolean```|```true``` if you want the label display text bigger, otherwise, ```false``` text display smaller
-6|Visible||```boolean```|```show``` or ```hide``` control when ```dialog``` load|![visible](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/visible.png)
+3|Label||```string```|the text you want to display on button
+4|Disabled||```boolean```|```lock``` or ```unlock``` button
+5|Visible||```boolean```|```show``` or ```hide``` control when ```dialog``` load|![visible](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/visible.png)
+6|On Click|```x```|[Event](Event)|trigger [event](Event) when button click
