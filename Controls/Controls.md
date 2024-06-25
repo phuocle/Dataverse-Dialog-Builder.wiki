@@ -1,36 +1,46 @@
-## Metadata
-* [Metadata](Metadata)
-* [Parameter](Parameter)
-* [Event](Event)
-* [JavaScript](JavaScript)
+The following table list the control you can drag'n'drop
 
-## Container
-* [Tab](Tab)
-* [Section](Section)
-* [Header](Header)
-* [Tab Header](TabHeader)
-* [Footer](Footer)
-* [Tab Footer](TabFooter)
+- ```Control Level 1``` can drag'n'drop to ```main``` ```Dataverse Dialog Builder``` designer
+- ```Control Level 2``` can drag'n'drop to ```Control Level 1```
+- ```Control Level 3``` can drag'n'drop to ```Control Level 2```
+- ```Control Level 4``` can drag'n'drop to ```Control Level 3```
+- ...
 
-## Control
-* [Label](Label)
-* [Button](Button)
-* [Textbox](Textbox)
-* [Textarea](Textarea)
-* [Rich Textbox](RichTextbox)
-* [Datetime](Datetime)
-* [Number](Number)
-* [Lookup](Lookup)
-* [Regarding](Regarding)
-* [Multiselect Lookup](MultiselectLookup)
-* [Iframe](Iframe)
-* [Dropdown](Dropdown)
-* [OptionSet](OptionSet)
-* [Entity OptionSet](EntityOptionset)
-* [Two Options](TwoOptions)
-* [Subgrid](Subgrid)
-* [Chart](Chart)
-* [Advanced Find](AdvancedFind)
-* [Advanced Find Result](AdvancedFindResult)
-* [Advanced Find And Result](AdvancedFindAndResult)
-* [Upload](Upload)
+|Control Level 1|Control Level 2|Control Level 3|Control Level 4|Notes|
+|-|-|-|-|-|
+|[MetaData](MetaData)||||```cannot delete``` or ```add new```
+||[Parameter](Parameter)
+||[Event](Event)
+||[JavaScript](JavaScript)
+|[Header](Header)||||Only ```1 header``` per ```dialog```
+||[Label](Label)
+|[Tabs](Tabs)||||```cannot delete``` or ```add new```
+||[Tab](Tab)|||<ul><li>Can ```add multiple tab``` to ```dialog```</li><li>```First tab``` display when ```dialog load```</li><li>```Other tab``` need use [move to another tab](moveTo) function to display</li></ul>
+|||[TabHeader](TabHeader)||Only ```1 tabheader``` per ```tab```
+||||[Label](Label)
+|||[Section](Section)||<ul><li>Can ```add multiple section``` on ```tab```</li><li>Only ```3 section``` per ```tab```</li><li>```Section``` render as ```column``` on ```dialog```</li></ul>
+||||[Label](Label)
+||||[Button](Button)
+||||[Textbox](Textbox)
+||||[Textarea](Textarea)
+||||[Rich Textbox](RichTextbox)
+||||[Datetime](Datetime)
+||||[Number](Number)
+||||[Lookup](Lookup)
+||||[Regarding](Regarding)
+||||[Multiselect Lookup](MultiselectLookup)
+||||[Iframe](Iframe)
+||||[Dropdown](Dropdown)
+||||[OptionSet](OptionSet)
+||||[Entity OptionSet](EntityOptionset)
+||||[Two Options](TwoOptions)
+||||[Subgrid](Subgrid)
+||||[Chart](Chart)
+||||[Advanced Find](AdvancedFind)
+||||[Advanced Find Result](AdvancedFindResult)
+||||[Advanced Find And Result](AdvancedFindAndResult)
+||||[Upload](Upload)
+|||[TabFooter](TabFooter)||Only ```1 tabfooter``` per ```tab```
+||||[Button](Button)
+|[Footer](Footer)||||Only ```1 footer``` per ```dialog```
+||[Button](Button)

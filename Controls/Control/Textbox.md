@@ -19,4 +19,3 @@ Render a ```texbox``` control on the ```dialog```
 6|Required||```boolean```|```show``` or ```hide``` ```red star```|![required](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/required.png)
 7|Disabled||```boolean```|```lock``` or ```unlock``` button|![disabled](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/disabled.png)
 8|Visible||```boolean```|```show``` or ```hide``` control when ```dialog``` load|![visible](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/visible.png)
-
