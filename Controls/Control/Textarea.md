@@ -13,9 +13,9 @@ Render a ```texarea``` control on the ```dialog```
 |:- |:- |:-: |:-: |:- |:-
 1|Type||```Textarea```|```Dataverse Dialog Builder Textarea``` control
 2|Logical Name|```x```|```string```|The ```logical name``` of the control
-3|Label||```string```|the text you want to display
+3|Label||```string```|The text you want to display
 4|Max Length|```x```|```int```|How many chars you can enter
-5|Rows|```x```|```int```|how many rows you want ```textarea``` render
+5|Rows|```x```|```int```|How many rows you want ```textarea``` render
 6|Required||```boolean```|```show``` or ```hide``` ```red star```|![required](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/required.png)
 7|Disabled||```boolean```|```lock``` or ```unlock``` button|![disabled](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/disabled.png)
 8|Visible||```boolean```|```show``` or ```hide``` control when ```dialog``` load|![visible](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/visible.png)
