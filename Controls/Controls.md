@@ -1,4 +1,4 @@
-The following table list the control you can drag'n'drop
+The following table list ```control``` you can drag'n'drop to ```Dataverse Dialog Builder``` designer
 
 - ```Control Level 1``` can drag'n'drop to ```main``` ```Dataverse Dialog Builder``` designer
 - ```Control Level 2``` can drag'n'drop to ```Control Level 1```
@@ -12,7 +12,7 @@ The following table list the control you can drag'n'drop
 ||[Parameter](Parameter)
 ||[Event](Event)
 ||[JavaScript](JavaScript)
-|[Header](Header)||||Only ```1 header``` per ```dialog```
+|[Header](Header)||||Only ```1 header``` per ```dialog```, ```can delete```
 ||[Label](Label)
 |[Tabs](Tabs)||||```cannot delete``` or ```add new```
 ||[Tab](Tab)|||<ul><li>Can ```add multiple tab``` to ```dialog```</li><li>```First tab``` display when ```dialog load```</li><li>```Other tab``` need use [move to another tab](moveTo) function to display</li></ul>
@@ -32,7 +32,7 @@ The following table list the control you can drag'n'drop
 ||||[Iframe](Iframe)
 ||||[Dropdown](Dropdown)
 ||||[OptionSet](OptionSet)
-||||[Entity OptionSet](EntityOptionset)
+||||[Entity OptionSet](EntityOptionSet)
 ||||[Two Options](TwoOptions)
 ||||[Subgrid](Subgrid)
 ||||[Chart](Chart)
@@ -42,5 +42,5 @@ The following table list the control you can drag'n'drop
 ||||[Upload](Upload)
 |||[TabFooter](TabFooter)||Only ```1 tabfooter``` per ```tab```
 ||||[Button](Button)
-|[Footer](Footer)||||Only ```1 footer``` per ```dialog```
+|[Footer](Footer)||||Only ```1 footer``` per ```dialog```, ```can delete```
 ||[Button](Button)
