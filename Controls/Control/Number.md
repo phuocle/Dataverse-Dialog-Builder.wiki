@@ -14,7 +14,7 @@ Render a ```number``` control on the ```dialog```
 1|Type||```Number```|```Dataverse Dialog Builder Number``` control
 2|Logical Name|```x```|```string```|The ```logical name``` of the control
 3|Label||```string```|the text you want to display
-4|Type|```x```|```string```|supported ```4``` types of number ```Whole Number```, ```Decimal Number```, ```Floating Point Number```, ```Currency```
+4|Number Type|```x```|```string```|supported ```4``` types of number ```Whole Number```, ```Decimal Number```, ```Floating Point Number```, ```Currency```
 5|Min Value|```x```|```int```|Minimum number you can enter
 6|Max Value|```x```|```int```|Maximum number you can enter
 7|Precision|```x```|```int```|How many decimal places
