@@ -10,7 +10,7 @@
 
 # Droppable
 * [TabHeader](TabHeader)
-* [Section](Section)
+* [Sections](Sections)
 * [TabFooter](TabFooter)
 
 # Draggable
