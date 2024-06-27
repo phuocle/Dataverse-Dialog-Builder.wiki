@@ -1,4 +1,4 @@
-A ```JavaScript``` reference file that you want to use
+A ```javascript webresource``` reference file that you want to use in ```dialog```
 # Virtual UI
 * Used by ```Dataverse Dialog Builder```
 
@@ -11,4 +11,4 @@ A ```JavaScript``` reference file that you want to use
 |#|Name|Required?|Type|Description|Note
 |:-: |:- |:-: |:-: |:- |:-
 ```1```|Type||```JavaScript```|```Dataverse Dialog Builder JavaScript``` control
-```2```|Library Name|```x```|```string```|A ```javascript webresouce``` you want to reference
+```2```|Library Name|```x```|```string```|A ```javascript webresource```reference file
