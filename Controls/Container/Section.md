@@ -1,4 +1,4 @@
-```Section``` is a ```body``` that allow you add control to dialog
+Main ```body``` allow you add [controls](Controls) to dialog
 # Virtual UI
 * Used by ```Dataverse Dialog Builder```
 
