@@ -15,6 +15,6 @@ A properties window of the selected control.
 * Github [Dataverse-Dialog-Builder](https://github.com/phuocle/Dataverse-Dialog-Builder)
 
 # 3. Controls
-All controls you can create by ```ataverse Dialog Builder```
+[Controls](Controls) you can create by ```Dataverse Dialog Builder```
 # 4. Form Designer
 Your form designer here.
