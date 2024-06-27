@@ -1,4 +1,4 @@
-A ```javascript webresource``` reference file that you want to use in ```dialog```
+A ```javascript webresource``` reference file that you want to use in dialog
 # Virtual UI
 * Used by ```Dataverse Dialog Builder```
 

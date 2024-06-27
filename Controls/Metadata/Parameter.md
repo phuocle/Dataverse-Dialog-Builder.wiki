@@ -1,5 +1,5 @@
-Parameter you can pass to ```dialog``` when you use function [openDialog](openDialog).\
-After that, you can access it in then [event](Event) ```OnLoad```.
+Parameter you can pass to dialog when you use function [openDialog](openDialog).
+After that, you can access it in then [event](Event) ```OnLoad``` or ```OnClick```.
 # Virtual UI
 * Used by ```Dataverse Dialog Builder```
 
