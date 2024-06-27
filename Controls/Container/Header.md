@@ -1,4 +1,4 @@
-A ```header``` section that you want to display [label](Label) in dialog
+```Header``` section only allow you add [label](Label) to dialog
 # Virtual UI
 * Used by ```Dataverse Dialog Builder```
 
