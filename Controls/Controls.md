@@ -18,7 +18,7 @@ The following table list ```control``` you can drag'n'drop to ```Dataverse Dialo
 ||[Tab](Tab)||||<ul><li>Can ```add multiple tab``` to ```dialog```</li><li>```First tab``` display when ```dialog load```</li><li>```Other tab``` need use [move to another tab](moveTo) function to display</li></ul>
 |||[TabHeader](TabHeader)|||Only ```1 tabheader``` per ```tab```
 ||||[Label](Label)
-|||[Sections](Sections)
+|||[Sections](Sections)|||Only ```1 sections``` per ```tab```
 ||||[Section](Section)||<ul><li>Can ```add multiple section``` per ```sections```</li><li>Only alllow ```3 section``` per ```sections```</li><li>```Section``` render as ```column``` on ```dialog```</li></ul>
 |||||[Label](Label)
 |||||[Button](Button)
