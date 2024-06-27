@@ -5,6 +5,9 @@ Like [header](Header), ```TabHeader``` section only allow you add [label](Label)
 # Droppable
 * [Label](Label)
 
+# Draggable
+* [Tab](Tab)
+
 # Properties
 ![tabheader_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Container/images/tabheader_properties.png)
 
