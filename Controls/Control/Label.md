@@ -1,6 +1,6 @@
 Render a ```label``` control on the ```dialog```
 
-# UI
+# Dialog UI
 ![label](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/label.png)
 
 # Draggable
