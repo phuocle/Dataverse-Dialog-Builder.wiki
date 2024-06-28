@@ -21,4 +21,3 @@ Render ```TwoOptions``` control on the dialog
 ```8```|Required||```boolean```|```show``` or ```hide``` required field
 ```9```|Disabled||```boolean```|```lock``` or ```unlock``` control|
 ```10```|Visible||```boolean```|```show``` or ```hide``` control
-

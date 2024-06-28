@@ -9,8 +9,8 @@ Render ```Number``` control on the dialog
 # Properties
 ![number_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/number_properties.png)
 
-|#|Name|Required?|Type|Description|Note
-|:-: |:- |:-: |:-: |:- |:-
+|#|Name|Required?|Type|Description
+|:-: |:- |:-: |:-: |:-
 ```1```|Type||```Number```|```Dataverse Dialog Builder Number``` control
 ```2```|Logical Name|```x```|```string```|The ```logical name``` of the control
 ```3```|Label||```string```|The text you want to display

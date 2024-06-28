@@ -9,8 +9,8 @@ Render ```DateTime``` control on the dialog
 # Properties
 ![datetime_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/datetime_properties.png)
 
-|#|Name|Required?|Type|Description|Note
-|:-: |:- |:-: |:-: |:- |:-
+|#|Name|Required?|Type|Description
+|:-: |:- |:-: |:-: |:-
 ```1```|Type||```DateTime```|```Dataverse Dialog Builder DateTime``` control
 ```2```|Logical Name|```x```|```string```|The ```logical name``` of the control
 ```3```|Label||```string```|The text you want to display

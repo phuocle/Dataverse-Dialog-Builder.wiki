@@ -19,5 +19,5 @@ Render ```Chart``` control on the dialog
 ```6```|Visualization Id|```x```|```string```|Select chart you want to display
 ```7```|View Picker?||```boolean```|
 ```8```|Chart Picker?||```boolean```|
-```9```|Rows|```x```|```int```|How many rows you want control render
+```9```|Rows|```x```|```int```|How many rows control render
 ```10```|Visible||```boolean```|```show``` or ```hide``` control

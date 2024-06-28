@@ -9,8 +9,8 @@ Render ```TextBox``` control on the dialog
 # Properties
 ![textbox_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/textbox_properties.png)
 
-|#|Name|Required?|Type|Description|Note
-|:-: |:- |:-: |:-: |:- |:-
+|#|Name|Required?|Type|Description
+|:-: |:- |:-: |:-: |:-
 ```1```|Type||```TextBox```|```Dataverse Dialog Builder TextBox``` control
 ```2```|Logical Name|```x```|```string```|The ```logical name``` of the control
 ```3```|Label||```string```|The text you want to display

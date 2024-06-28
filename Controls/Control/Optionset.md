@@ -9,8 +9,8 @@ Render ```OptionSet``` control on the dialog
 # Properties
 ![optionset_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/optionset_properties.png)
 
-|#|Name|Required?|Type|Description|Note
-|:-: |:- |:-: |:-: |:- |:-
+|#|Name|Required?|Type|Description
+|:-: |:- |:-: |:-: |:-
 ```1```|Type||```OptionSet```|```Dataverse Dialog Builder OptionSet``` control
 ```2```|Logical Name|```x```|```string```|The ```logical name``` of the control
 ```3```|Label||```string```|The text you want to display

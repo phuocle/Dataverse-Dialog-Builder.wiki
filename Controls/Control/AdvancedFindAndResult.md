@@ -1,4 +1,4 @@
-Render ```AdvancedFindAndResult``` control on the dialog
+The ```AdvancedFindAndResult``` control is a combination of the ```AdvancedFind``` control and the ```AdvancedFindResult``` control
 
 # Dialog UI
 ![advfindandresult](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/advfindandresult.png)
@@ -13,7 +13,7 @@ Render ```AdvancedFindAndResult``` control on the dialog
 |:-: |:- |:-: |:-: |:-
 ```1```|Type||```AdvancedFindAndResult```|```Dataverse Dialog Builder AdvancedFindAndResult``` control
 ```2```|Logical Name|```x```|```string```|The ```logical name``` of the control
-```4```|Parameter FetchXml (SafeString)|```x```|```Parameter```|**```input```**, ```FetchXml``` code use to render subgrid by ```AdvancedFindAndResult``` control
-```5```|Parameter Entity Logical Name (SafeString)|```x```|```Parameter```|**```input```**, ```Primary entity``` use by ```AdvancedFindAndResult``` control
-```3```|Rows|```x```|```int```|How many rows you want control render
+```3```|Parameter FetchXml (SafeString)|```x```|```Parameter```|**```input```**, ```FetchXml``` code use to render subgrid by ```AdvancedFindAndResult``` control
+```4```|Parameter Entity Logical Name (SafeString)|```x```|```Parameter```|**```input```**, ```Primary entity``` use by ```AdvancedFindAndResult``` control
+```5```|Rows|```x```|```int```|How many rows control render
 ```6```|Visible||```boolean```|```show``` or ```hide``` control

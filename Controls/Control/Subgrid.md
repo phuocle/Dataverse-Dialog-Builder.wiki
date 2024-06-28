@@ -9,8 +9,8 @@ Render ```Subgrid``` control on the dialog
 # Properties
 ![subgrid_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/subgrid_properties.png)
 
-|#|Name|Required?|Type|Description|Note
-|:-: |:- |:-: |:-: |:- |:-
+|#|Name|Required?|Type|Description
+|:-: |:- |:-: |:-: |:-
 ```1```|Type||```Subgrid```|```Dataverse Dialog Builder Subgrid``` control
 ```2```|Logical Name|```x```|```string```|The ```logical name``` of the control
 ```3```|Label||```string```|The text you want to display
@@ -20,6 +20,6 @@ Render ```Subgrid``` control on the dialog
 ```7```|Contextual?||```boolean```|
 ```8```|Quick Find?||```boolean```|
 ```9```|View Picker?||```boolean```|
-```10```|Rows|```x```|```int```|How many rows you want control render
+```10```|Rows|```x```|```int```|How many rows control render
 ```11```|Visible||```boolean```|```show``` or ```hide``` control
 
