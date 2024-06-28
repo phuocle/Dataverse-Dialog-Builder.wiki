@@ -1,4 +1,4 @@
-A section, like a ```body``` that you want to display one or more [tab](Tab) in dialog
+A section, like a ```body``` that you want to display one or more ```Tab``` in dialog
 # Virtual UI
 * Used by ```Dataverse Dialog Builder```
 

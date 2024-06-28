@@ -10,7 +10,7 @@
         * [Tab](Tab)
         * [Section](Section)
         * [Header](Header)
-        * [TabHeade](TabHeader)
+        * [TabHeader](TabHeader)
         * [Footer](Footer)
         * [TabFooter](TabFooter)
     * [Controls](Controls)

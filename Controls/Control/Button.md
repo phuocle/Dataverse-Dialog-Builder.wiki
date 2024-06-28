@@ -1,7 +1,7 @@
 Render ```Button``` control on the dialog
 
 # Dialog UI
-![label](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/button.png)
+![button](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/button.png)
 
 # Draggable
 * [Footer](Footer)

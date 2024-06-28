@@ -1,4 +1,4 @@
-```TabFooter``` section only allow you add [button](Button) to dialog
+```TabFooter``` section only allow you add ```Button``` to dialog
 # Virtual UI
 * Used by ```Dataverse Dialog Builder```
 

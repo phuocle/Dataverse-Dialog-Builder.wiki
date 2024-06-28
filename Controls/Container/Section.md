@@ -1,4 +1,4 @@
-Main ```body``` allow you add [controls](Controls) to dialog
+Main ```body``` allow you add controls to dialog
 # Virtual UI
 * Used by ```Dataverse Dialog Builder```
 

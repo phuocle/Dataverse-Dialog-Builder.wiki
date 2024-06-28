@@ -1,4 +1,4 @@
-Like [header](Header), ```TabHeader``` section only allow you add [label](Label) to dialog
+Like ```Header```, ```TabHeader``` section only allow you add ```Label``` to dialog
 # Virtual UI
 * Used by ```Dataverse Dialog Builder```
 
