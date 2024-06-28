@@ -18,4 +18,4 @@ Render ```MultiselectLookup``` control on the dialog
 ```5```|Parameter Is Disabled (SafeString)|```x```|```Parameter```|**```input```**, ```lock``` or ```unlock``` by ```Parameter```, ```cannot``` use the OOB JavaScript function ```setDisabled```
 ```6```|Parameter Disable Mru (SafeString)|```x```|```Parameter```|**```input```**, disable ```mru``` by ```Parameter```
 ```7```|Parameter Selected Entities (SafeString)|```x```|```Parameter```|**```output```**, return an ```array``` object ```selected``` value
-```8```|Visible||```boolean```|```show``` or ```hide``` control when dialog load
+```8```|Visible||```boolean```|```show``` or ```hide``` control

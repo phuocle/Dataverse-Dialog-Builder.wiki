@@ -9,8 +9,8 @@ Render ```Chart``` control on the dialog
 # Properties
 ![chart_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/chart_properties.png)
 
-|#|Name|Required?|Type|Description|Note
-|:-: |:- |:-: |:-: |:- |:-
+|#|Name|Required?|Type|Description
+|:-: |:- |:-: |:-: |:-
 ```1```|Type||```Chart```|```Dataverse Dialog Builder Chart``` control
 ```2```|Logical Name|```x```|```string```|The ```logical name``` of the control
 ```3```|Label||```string```|The text you want to display
@@ -20,5 +20,4 @@ Render ```Chart``` control on the dialog
 ```7```|View Picker?||```boolean```|
 ```8```|Chart Picker?||```boolean```|
 ```9```|Rows|```x```|```int```|How many rows you want control render
-```10```|Visible||```boolean```|```show``` or ```hide``` control when dialog load|![visible](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/visible.png)
-
+```10```|Visible||```boolean```|```show``` or ```hide``` control

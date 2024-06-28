@@ -17,4 +17,4 @@ Render ```AdvancedFind``` control on the dialog
 ```4```|Parameter FetchXml (SafeString)|```x```|```Parameter```|**```output```**, return ```FetchXml``` code by ```AdvancedFind``` control
 ```5```|Parameter Is Valid (Boolean)|```x```|```Parameter```|**```output```**, return ```true``` if ```AdvancedFind``` control render error
 ```6```|Parameter Validation Error Message (SafeString)|```x```|```Parameter```|**```output```**, return ```error message``` when ```Parameter Is Valid (Boolean)``` return ```true```
-```7```|Visible||```boolean```|```show``` or ```hide``` control when dialog load
+```7```|Visible||```boolean```|```show``` or ```hide``` control

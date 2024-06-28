@@ -30,7 +30,7 @@ Render ```Lookup``` control on the dialog
 ```17```|Auto Resolve||```boolean```|
 ```18```|Use Main Form Dialog For Create||```boolean```|
 ```19```|Use Main Form Dialog For Edit||```boolean```|
-```20```|Required||```boolean```|```show``` or ```hide``` ```red star```|![required](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/required.png)
-```21```|Disabled||```boolean```|```lock``` or ```unlock``` control|![disabled](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/disabled.png)
-```22```|Visible||```boolean```|```show``` or ```hide``` control when dialog load|![visible](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/visible.png)
+```20```|Required||```boolean```|```show``` or ```hide``` required field|
+```21```|Disabled||```boolean```|```lock``` or ```unlock``` control
+```22```|Visible||```boolean```|```show``` or ```hide``` control
 

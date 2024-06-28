@@ -18,4 +18,4 @@ Render ```Label``` control on the dialog
 ```3```|Label||```string```|The text you want to display
 ```4```|Rows|```x```|```int```|How many rows control render
 ```5```|Is Title||```boolean```|```true``` display text bigger, otherwise, ```false``` text display smaller
-```6```|Visible||```boolean```|```show``` or ```hide``` control when dialog load
+```6```|Visible||```boolean```|```show``` or ```hide``` control

@@ -21,5 +21,5 @@ Render ```Iframe``` control on the dialog
 ```8```|Scrolling||```boolean```|
 ```9```|Border||```boolean```|
 ```10```|Show On Mobile Client||```boolean```
-```11```|Visible||```boolean```|```show``` or ```hide``` control when dialog load|![visible](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/visible.png)
+```11```|Visible||```boolean```|```show``` or ```hide``` control
 

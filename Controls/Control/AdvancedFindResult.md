@@ -18,4 +18,4 @@ Render a ```AdvancedFindResult``` control on the dialog
 ```5```|Parameter Layout Xml (SafeString)|```x```|```Parameter```|**```input```**, ```LayoutXml``` code use by ```AdvancedFindResult``` control to build subgrid columns
 ```6```|Parameter Selected Records (SafeString)|```x```|```Parameter```|**```output```**, return ```selected records``` by ```AdvancedFindResult``` control
 ```7```|Rows|```x```|```int```|How many rows you want control render
-```8```|Visible||```boolean```|```show``` or ```hide``` control when dialog load
+```8```|Visible||```boolean```|```show``` or ```hide``` control

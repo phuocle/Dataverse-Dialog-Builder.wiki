@@ -21,5 +21,5 @@ Render ```Subgrid``` control on the dialog
 ```8```|Quick Find?||```boolean```|
 ```9```|View Picker?||```boolean```|
 ```10```|Rows|```x```|```int```|How many rows you want control render
-```11```|Visible||```boolean```|```show``` or ```hide``` control when dialog load|![visible](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/visible.png)
+```11```|Visible||```boolean```|```show``` or ```hide``` control
 
