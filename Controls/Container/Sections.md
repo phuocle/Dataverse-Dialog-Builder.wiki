@@ -1,4 +1,3 @@
-Contains ```1``` or ```2``` or ```3``` ```Section```
 # Virtual UI
 * Used by ```Dataverse Dialog Builder```
 
@@ -11,6 +10,6 @@ Contains ```1``` or ```2``` or ```3``` ```Section```
 # Properties
 ![sections_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Container/images/sections_properties.png)
 
-|#|Name|Required?|Type|Description|Note
-|:-: |:- |:-: |:-: |:- |:-
+|#|Name|Required?|Type|Description
+|:-: |:- |:-: |:-: |:-
 ```1```|Type||```Sections```|```Dataverse Dialog Builder Sections``` control

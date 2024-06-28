@@ -1,4 +1,3 @@
-A section, like a ```body``` that you want to display one or more ```Tab``` in dialog
 # Virtual UI
 * Used by ```Dataverse Dialog Builder```
 
@@ -8,6 +7,6 @@ A section, like a ```body``` that you want to display one or more ```Tab``` in d
 # Properties
 ![tabs_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Container/images/tabs_properties.png)
 
-|#|Name|Required?|Type|Description|Note
-|:-: |:- |:-: |:-: |:- |:-
+|#|Name|Required?|Type|Description
+|:-: |:- |:-: |:-: |:-
 ```1```|Type||```Tabs```|```Dataverse Dialog Builder Tabs``` control

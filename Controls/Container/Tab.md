@@ -19,8 +19,8 @@
 # Properties
 ![tab_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Container/images/tab_properties.png)
 
-|#|Name|Required?|Type|Description|Note
-|:-: |:- |:-: |:-: |:- |:-
+|#|Name|Required?|Type|Description
+|:-: |:- |:-: |:-: |:-
 ```1```|Type||```Tab```|```Dataverse Dialog Builder Tab``` control
-```2```|Logical Name|```x```|```string```|The ```logical name``` of the control|This ```logical name``` used with [moveTo](moveTo) function to move between each tab
-```3```|Visible||```boolean```|```show``` or ```hide``` tab
+```2```|Logical Name|```x```|```string```|The ```logical name``` of the control<br/>Use with [moveTo](moveTo) function to move between each ```Tab```
+```3```|Visible||```boolean```|```show``` or ```hide``` control

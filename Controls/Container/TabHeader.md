@@ -1,4 +1,3 @@
-Like ```Header```, ```TabHeader``` section only allow you add ```Label``` to dialog
 # Virtual UI
 * Used by ```Dataverse Dialog Builder```
 
@@ -11,6 +10,6 @@ Like ```Header```, ```TabHeader``` section only allow you add ```Label``` to dia
 # Properties
 ![tabheader_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Container/images/tabheader_properties.png)
 
-|#|Name|Required?|Type|Description|Note
-|:-: |:- |:-: |:-: |:- |:-
+|#|Name|Required?|Type|Description
+|:-: |:- |:-: |:-: |:-
 ```1```|Type||```TabHeader```|```Dataverse Dialog Builder TabHeader``` control

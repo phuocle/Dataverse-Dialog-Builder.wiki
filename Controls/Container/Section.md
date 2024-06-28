@@ -1,4 +1,3 @@
-Main ```body``` allow you add controls to dialog
 # Virtual UI
 * Used by ```Dataverse Dialog Builder```
 
@@ -31,12 +30,12 @@ Main ```body``` allow you add controls to dialog
 # Properties
 ![section_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Container/images/section_properties.png)
 
-|#|Name|Required?|Type|Description|Note
-|:-: |:- |:-: |:-: |:- |:-
+|#|Name|Required?|Type|Description
+|:-: |:- |:-: |:-: |:-
 ```1```|Type||```Section```|```Dataverse Dialog Builder Section``` control
 ```2```|Logical Name|```x```|```string```|The ```logical name``` of the control
 ```3```|Label||```string```|The text you want to display
 ```4```|Label Width|```x```|```int```|The width of label
 ```5```|Label Alignment|```x```|```string```|<ul><li>```Left```</li><li>```Center```</li><li>```Right```</li>
 ```6```|Label Position|```x```|```string```|<ul><li>```Left```</li><li>```Top```</li>
-```7```|Visible||```boolean```|```show``` or ```hide``` section
+```7```|Visible||```boolean```|```show``` or ```hide``` control
