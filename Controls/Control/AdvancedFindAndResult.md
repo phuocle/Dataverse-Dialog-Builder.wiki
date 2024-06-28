@@ -1,4 +1,4 @@
-Render a ```advancedfindresult``` control on the dialog
+Render ```AdvancedFindAndResult``` control on the dialog
 
 # Dialog UI
-![advfindresult](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/advfindresult.png)
+![advfindandresult](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/advfindandresult.png)

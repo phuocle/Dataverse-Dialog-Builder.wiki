@@ -34,7 +34,7 @@ The following table list ```control``` you can drag'n'drop to ```Dataverse Dialo
 |||||[Dropdown](Dropdown)
 |||||[OptionSet](OptionSet)
 |||||[Entity OptionSet](EntityOptionSet)
-|||||[Two Options](TwoOptions)
+|||||[TwoOptions](TwoOptions)
 |||||[Subgrid](Subgrid)
 |||||[Chart](Chart)
 |||||[Advanced Find](AdvancedFind)
