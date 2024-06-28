@@ -8,8 +8,8 @@ An event that use with [button](Button) ```OnClick``` or [Metadata](Metadata) ``
 # Properties
 ![event_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Metadata/images/event_properties.png)
 
-|#|Name|Required?|Type|Description|Note
-|:-: |:- |:-: |:-: |:- |:-
+|#|Name|Required?|Type|Description
+|:-: |:- |:-: |:-: |:-
 ```1```|Type||```Event```|```Dataverse Dialog Builder Event``` control
 ```2```|Event Type|```x```|```string```|Supported types<ul><li>```OnClick```</li><li>```OnLoad```</li></ul>
 ```3```|Library Name|```x```|```string```|A ```javascript webresource```
