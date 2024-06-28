@@ -22,9 +22,9 @@ The following table list ```control``` you can drag'n'drop to ```Dataverse Dialo
 ||||[Section](Section)||<ul><li>Can ```add multiple section``` per ```sections```</li><li>Only alllow ```3 section``` per ```sections```</li><li>```Section``` render as ```column``` on ```dialog```</li></ul>
 |||||[Label](Label)
 |||||[Button](Button)
-|||||[Textbox](Textbox)
-|||||[Textarea](Textarea)
-|||||[Rich Textbox](RichTextbox)
+|||||[TextBox](Textbox)
+|||||[TextArea](Textarea)
+|||||[Rich TextBox](RichTextbox)
 |||||[Datetime](Datetime)
 |||||[Number](Number)
 |||||[Lookup](Lookup)

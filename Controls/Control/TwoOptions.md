@@ -1,4 +1,4 @@
-Render a ```TwoOptions``` control on the dialog
+Render ```TwoOptions``` control on the dialog
 
 # UI
 ![twooptions](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/twooptions.png)

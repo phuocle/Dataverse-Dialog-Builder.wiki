@@ -1,4 +1,4 @@
-Render a ```button``` control on the dialog
+Render ```Button``` control on the dialog
 
 # Dialog UI
 ![label](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/button.png)
@@ -17,4 +17,4 @@ Render a ```button``` control on the dialog
 ```3```|Label||```string```|The text you want to display
 ```4```|Disabled||```boolean```|```lock``` or ```unlock``` control|![disabled](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/disabled.png)
 ```5```|Visible||```boolean```|```show``` or ```hide``` control when dialog load|![visible](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/visible.png)
-6|On Click|```x```|[Event](Event)|Trigger an [event](Event) when button click
+6|On Click|```x```|```event```|Trigger an [event](Event) when button click

@@ -1,4 +1,4 @@
-Render a ```SubGrid``` control on the dialog
+Render ```Subgrid``` control on the dialog
 
 # Dialog UI
 ![subgrid](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/subgrid.png)
@@ -11,7 +11,7 @@ Render a ```SubGrid``` control on the dialog
 
 |#|Name|Required?|Type|Description|Note
 |:-: |:- |:-: |:-: |:- |:-
-```1```|Type||```SubGrid```|```Dataverse Dialog Builder SubGrid``` control
+```1```|Type||```Subgrid```|```Dataverse Dialog Builder Subgrid``` control
 ```2```|Logical Name|```x```|```string```|The ```logical name``` of the control
 ```3```|Label||```string```|The text you want to display
 ```4```|Entity Logical Name|```x```|```string```|Select primary entity of subgrid

@@ -1,4 +1,4 @@
-Render a ```optionset``` control on the dialog
+Render ```OptionSet``` control on the dialog
 
 # Dialog UI
 ![optionset](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/optionset.png)

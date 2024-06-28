@@ -1,4 +1,4 @@
-Render a ```regarding``` control on the dialog
+Render ```Regarding``` control on the dialog
 
 # Dialog UI
 ![regarding](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/regarding.png)

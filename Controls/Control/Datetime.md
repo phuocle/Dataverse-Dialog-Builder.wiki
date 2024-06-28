@@ -1,4 +1,4 @@
-Render a ```datetime``` control on the dialog
+Render ```DateTime``` control on the dialog
 
 # Dialog UI
 ![datetime](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/datetime.png)

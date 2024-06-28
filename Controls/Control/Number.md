@@ -1,4 +1,4 @@
-Render a ```number``` control on the dialog
+Render ```Number``` control on the dialog
 
 # Dialog UI
 ![number](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/number.png)

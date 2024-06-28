@@ -1,4 +1,4 @@
-Render a ```dropdown``` control on the dialog
+Render ```Dropdown``` control on the dialog
 
 # Dialog UI
 ![dropdown](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/dropdown.png)
