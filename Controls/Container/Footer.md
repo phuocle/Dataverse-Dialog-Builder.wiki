@@ -3,7 +3,7 @@
 * Used by ```Dataverse Dialog Builder```
 
 # Droppable
-* [Label](Label)
+* [Button](Button)
 
 # Properties
 ![footer_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Container/images/footer_properties.png)
