@@ -1,4 +1,4 @@
-The parameter you can pass to dialog when you use the function [openDialog](openDialog).
+The parameter you can pass to dialog when you use the function [openDialog](openDialog)
 
 # Virtual UI
 * Used by ```Dataverse Dialog Builder```

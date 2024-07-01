@@ -1,4 +1,4 @@
-An event that use with [Button](Button) ```OnClick``` or [Metadata](Metadata) ```OnLoad```
+An event bind with [Button](Button) ```OnClick``` or [Metadata](Metadata) ```OnLoad```
 # Virtual UI
 * Used by ```Dataverse Dialog Builder```
 
