@@ -1,4 +1,4 @@
-The ```Advanced Find And Result``` control is a combination of the ```AdvancedFind``` control and the ```AdvancedFindResult``` control
+The ```Advanced Find And Result``` control is a combination of the ```Advanced Find``` control and the ```Advanced Find Result``` control
 
 # Dialog UI
 ![advfindandresult](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/advfindandresult.png)
