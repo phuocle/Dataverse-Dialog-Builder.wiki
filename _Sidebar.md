@@ -24,7 +24,7 @@
         * [TextBox](Textbox)
         * [TextArea](Textarea)
         * [Rich TextBox](RichTextBox)
-        * [Datetime](Datetime)
+        * [DateTime](DateTime)
         * [Number](Number)
         * [Lookup](Lookup)
         * [Regarding](Regarding)

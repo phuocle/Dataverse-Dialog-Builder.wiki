@@ -7,7 +7,7 @@
 * [Textbox](Textbox)
 * [Textarea](Textarea)
 * [Rich Textbox](RichTextBox)
-* [Datetime](Datetime)
+* [DateTime](DateTime)
 * [Number](Number)
 * [Lookup](Lookup)
 * [Regarding](Regarding)
