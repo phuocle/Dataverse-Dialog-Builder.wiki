@@ -4,6 +4,9 @@
 # Droppable
 * [Label](Label)
 
+# Draggable
+* [Metadata](Metadata)
+
 # Properties
 ![header_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Container/images/header_properties.png)
 

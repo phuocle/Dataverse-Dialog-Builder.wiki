@@ -4,6 +4,9 @@
 # Droppable
 * [Button](Button)
 
+# Draggable
+* [Metadata](Metadata)
+
 # Properties
 ![footer_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Container/images/footer_properties.png)
 
