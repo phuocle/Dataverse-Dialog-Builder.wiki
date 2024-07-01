@@ -1,5 +1,3 @@
-Render ```Label``` control on the dialog
-
 # Dialog UI
 ![label](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/label.png)
 
