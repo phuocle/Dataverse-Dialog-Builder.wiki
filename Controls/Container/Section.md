@@ -19,9 +19,9 @@
 * [Two Options](TwoOptions)
 * [Subgrid](Subgrid)
 * [Chart](Chart)
-* [Advanced Find](Advanced Find)
-* [Advanced Find Result](Advanced Find Result)
-* [Advanced Find And Result](Advanced Find And Result)
+* [Advanced Find](Advanced-Find)
+* [Advanced Find Result](Advanced-Find-Result)
+* [Advanced Find And Result](Advanced-Find-And-Result)
 * [Upload](Upload)
 
 # Draggable

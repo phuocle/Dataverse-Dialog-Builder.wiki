@@ -37,9 +37,9 @@ The following table list ```control``` you can drag'n'drop to ```Dataverse Dialo
 |||||[TwoOptions](TwoOptions)
 |||||[Subgrid](Subgrid)
 |||||[Chart](Chart)
-|||||[Advanced Find](Advanced Find)
-|||||[Advanced Find Result](Advanced Find Result)
-|||||[Advanced Find And Result](Advanced Find And Result)
+|||||[Advanced Find](Advanced-Find)
+|||||[Advanced Find Result](Advanced-Find-Result)
+|||||[Advanced Find And Result](Advanced-Find-And-Result)
 |||||[Upload](Upload)
 |||[TabFooter](TabFooter)|||Only ```1``` ```tabfooter``` per ```tab```
 ||||[Button](Button)
