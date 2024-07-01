@@ -1,4 +1,4 @@
-Contains ```1``` or ```more``` ```Tab```
+Contains ```1``` or ```more``` ```Tab```, ```cannot delete```
 
 # Virtual UI
 * Used by ```Dataverse Dialog Builder```

@@ -1,4 +1,4 @@
-Contains ```virtual UI``` used by ```Dataverse Dialog Builder```
+Contains ```virtual UI``` used by ```Dataverse Dialog Builder```, ```cannot delete```
 
 # Virtual UI
 * Used by ```Dataverse Dialog Builder```
