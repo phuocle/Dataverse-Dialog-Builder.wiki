@@ -1,5 +1,3 @@
-Render ```Number``` control on the dialog
-
 # Dialog UI
 ![number](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/number.png)
 
@@ -17,7 +15,7 @@ Render ```Number``` control on the dialog
 ```4```|Number Type|```x```|```string```|Supported ```4``` types<ul><li>```Whole Number```</li><li>```Decimal Number```</li><li>```Floating Point Number```</li><li>```Currency```</li></ul>
 ```5```|Min Value|```x```|```int```|Minimum number you can enter
 ```6```|Max Value|```x```|```int```|Maximum number you can enter
-```7```|Precision|```x```|```int```|How many decimal places
-```8```|Required||```boolean```|```show``` or ```hide``` required field|
+```7```|Precision|```x```|```int```|How many decimal places you can enter
+```8```|Required||```boolean```|```show``` or ```hide``` required field
 ```9```|Disabled||```boolean```|```lock``` or ```unlock``` control
 ```10```|Visible||```boolean```|```show``` or ```hide``` control

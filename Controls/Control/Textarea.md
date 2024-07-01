@@ -14,6 +14,6 @@
 ```3```|Label||```string```|The text you want to display
 ```4```|Max Length|```x```|```int```|How many chars you can enter
 ```5```|Rows|```x```|```int```|How many rows control render
-```6```|Required||```boolean```|```show``` or ```hide``` required field|
+```6```|Required||```boolean```|```show``` or ```hide``` required field
 ```7```|Disabled||```boolean```|```lock``` or ```unlock``` control
 ```8```|Visible||```boolean```|```show``` or ```hide``` control

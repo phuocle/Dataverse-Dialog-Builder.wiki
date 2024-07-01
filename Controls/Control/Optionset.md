@@ -18,6 +18,6 @@ Render ```OptionSet``` control on the dialog
 ```5```|Is Dynamic?||```boolean```|```true``` if you want add dynamic OptionSet on the ```OnLoad``` event, otherwise ```false``` that allow you select ```local``` or ```global``` OptionSet
 ```6```|Logical Type||```string```|Select ```local``` or ```global``` Logical Type
 ```7```|Logical OptionSet|```x```|```string```|Select ```local``` or ```global``` OptionSet
-```8```|Required||```boolean```|```show``` or ```hide``` required field|
+```8```|Required||```boolean```|```show``` or ```hide``` required field
 ```9```|Disabled||```boolean```|```lock``` or ```unlock``` control
 ```10```|Visible||```boolean```|```show``` or ```hide``` control

@@ -30,7 +30,7 @@ Render ```Lookup``` control on the dialog
 ```17```|Auto Resolve||```boolean```|
 ```18```|Use Main Form Dialog For Create||```boolean```|
 ```19```|Use Main Form Dialog For Edit||```boolean```|
-```20```|Required||```boolean```|```show``` or ```hide``` required field|
+```20```|Required||```boolean```|```show``` or ```hide``` required field
 ```21```|Disabled||```boolean```|```lock``` or ```unlock``` control
 ```22```|Visible||```boolean```|```show``` or ```hide``` control
 
