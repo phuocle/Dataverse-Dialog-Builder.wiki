@@ -1,3 +1,5 @@
+Only ```1``` ```footer``` per dialog, ```can delete```
+
 # Virtual UI
 * Used by ```Dataverse Dialog Builder```
 
