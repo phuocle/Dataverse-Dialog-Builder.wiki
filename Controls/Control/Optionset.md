@@ -1,5 +1,3 @@
-Render ```OptionSet``` control on the dialog
-
 # Dialog UI
 ![optionset](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/optionset.png)
 
@@ -17,7 +15,9 @@ Render ```OptionSet``` control on the dialog
 ```4```|OptionSet Type|```x```|```string```|Supported ```2``` types<ul><li>```OptionSet```</li><li>```MultiSelect OptionSet```</li></ul>
 ```5```|Is Dynamic?||```boolean```|```true``` if you want add dynamic OptionSet on the ```OnLoad``` event, otherwise ```false``` that allow you select ```local``` or ```global``` OptionSet
 ```6```|Logical Type||```string```|Select ```local``` or ```global``` Logical Type
-```7```|Logical OptionSet|```x```|```string```|Select ```local``` or ```global``` OptionSet
-```8```|Required||```boolean```|```show``` or ```hide``` required field
-```9```|Disabled||```boolean```|```lock``` or ```unlock``` control
-```10```|Visible||```boolean```|```show``` or ```hide``` control
+```7```|Local Entity Logical Name|```x```|```string```|Select ```entity``` ```logical name```
+```8```|Logical OptionSet|```x```|```string```|Select ```local``` ```logical OptionSet name```
+```9```|Default Value||```string```|Select ```default``` value if need
+```10```|Required||```boolean```|```show``` or ```hide``` required field
+```11```|Disabled||```boolean```|```lock``` or ```unlock``` control
+```12```|Visible||```boolean```|```show``` or ```hide``` control
