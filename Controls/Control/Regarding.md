@@ -1,5 +1,3 @@
-Render ```Regarding``` control on the dialog
-
 # Dialog UI
 ![regarding](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/regarding.png)
 
@@ -17,4 +15,3 @@ Render ```Regarding``` control on the dialog
 ```4```|Required||```boolean```|```show``` or ```hide``` required field
 ```5```|Disabled||```boolean```|```lock``` or ```unlock``` control
 ```6```|Visible||```boolean```|```show``` or ```hide``` control
-
