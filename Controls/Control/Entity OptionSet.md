@@ -5,7 +5,7 @@
 * [Section](Section)
 
 # Properties
-![dropdown_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/dropdown_properties.png)
+![entityoptionset_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/entityoptionset_properties.png)
 
 |#|Name|Required?|Type|Description
 |:-: |:- |:-: |:-: |:-
