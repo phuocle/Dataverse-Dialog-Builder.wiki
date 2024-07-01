@@ -1,5 +1,3 @@
-Render ```TextBox``` control on the dialog
-
 # Dialog UI
 ![textbox](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/textbox.png)
 
