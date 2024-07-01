@@ -1,3 +1,5 @@
+Only ```1``` ```TabFooter``` per ```Tab```
+
 # Virtual UI
 * Used by ```Dataverse Dialog Builder```
 
