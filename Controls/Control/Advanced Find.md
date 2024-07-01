@@ -11,8 +11,8 @@
 |:-: |:- |:-: |:-: |:-
 ```1```|Type||```AdvancedFind```|```Dataverse Dialog Builder AdvancedFind``` control
 ```2```|Logical Name|```x```|```string```|The ```logical name``` of the control
-```3```|Parameter Entity Logical Name (SafeString)|```x```|```Parameter```|**```input```**, ```Primary entity``` use by ```AdvancedFind``` control
-```4```|Parameter FetchXml (SafeString)|```x```|```Parameter```|**```output```**, return ```FetchXml``` code by ```AdvancedFind``` control
-```5```|Parameter Is Valid (Boolean)|```x```|```Parameter```|**```output```**, return ```true``` if ```AdvancedFind``` control render error
+```3```|Parameter Entity Logical Name (SafeString)|```x```|```Parameter```|**```input```**, ```Primary entity``` use by ```Advanced Find``` control
+```4```|Parameter FetchXml (SafeString)|```x```|```Parameter```|**```output```**, return ```FetchXml``` code by ```Advanced Find``` control
+```5```|Parameter Is Valid (Boolean)|```x```|```Parameter```|**```output```**, return ```true``` if ```Advanced Find``` control render error
 ```6```|Parameter Validation Error Message (SafeString)|```x```|```Parameter```|**```output```**, return ```error message``` when ```Parameter Is Valid (Boolean)``` return ```true```
 ```7```|Visible||```boolean```|```show``` or ```hide``` control

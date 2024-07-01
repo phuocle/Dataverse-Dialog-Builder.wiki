@@ -21,7 +21,7 @@
 * [Chart](Chart)
 * [Advanced Find](AdvancedFind)
 * [Advanced Find Result](AdvancedFindResult)
-* [Advanced Find And Result](AdvancedFindAndResult)
+* [Advanced Find And Result](Advanced Find And Result)
 * [Upload](Upload)
 
 # Draggable

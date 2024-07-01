@@ -9,7 +9,7 @@
 
 |#|Name|Required?|Type|Description
 |:-: |:- |:-: |:-: |:-
-```1```|Type||```Dropdown```|```Dataverse Dialog Builder Dropdown``` control
+```1```|Type||```EntityOptionSet```|```Dataverse Dialog Builder EntityOptionSet``` control
 ```2```|Logical Name|```x```|```string```|The ```logical name``` of the control
 ```3```|Label||```string```|The text you want to display
 ```4```|Parameter Entity Logical Name (SafeString)|```x```|```Parameter```|**```output```**, return ```entity logical name``` by ```Entity OptionSet``` control
