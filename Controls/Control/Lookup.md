@@ -1,5 +1,3 @@
-Render ```Lookup``` control on the dialog
-
 # Dialog UI
 ![lookup](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/lookup.png)
 
