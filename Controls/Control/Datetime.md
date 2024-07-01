@@ -1,5 +1,3 @@
-Render ```DateTime``` control on the dialog
-
 # Dialog UI
 ![datetime](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/datetime.png)
 
@@ -18,4 +16,3 @@ Render ```DateTime``` control on the dialog
 ```5```|Required||```boolean```|```show``` or ```hide``` required field|
 ```6```|Disabled||```boolean```|```lock``` or ```unlock``` control
 ```7```|Visible||```boolean```|```show``` or ```hide``` control
-
