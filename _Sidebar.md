@@ -32,7 +32,7 @@
         * [Iframe](Iframe)
         * [Dropdown](Dropdown)
         * [OptionSet](OptionSet)
-        * [Entity OptionSet](EntityOptionSet)
+        * [Entity OptionSet](Entity-OptionSet)
         * [TwoOptions](TwoOptions)
         * [Subgrid](Subgrid)
         * [Chart](Chart)

@@ -33,7 +33,7 @@ The following table list ```control``` you can drag'n'drop to ```Dataverse Dialo
 |||||[Iframe](Iframe)
 |||||[Dropdown](Dropdown)
 |||||[OptionSet](OptionSet)
-|||||[Entity OptionSet](EntityOptionSet)
+|||||[Entity OptionSet](Entity-OptionSet)
 |||||[TwoOptions](TwoOptions)
 |||||[Subgrid](Subgrid)
 |||||[Chart](Chart)

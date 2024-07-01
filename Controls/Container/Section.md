@@ -15,7 +15,7 @@
 * [Iframe](Iframe)
 * [Dropdown](Dropdown)
 * [OptionSet](OptionSet)
-* [Entity OptionSet](EntityOptionSet)
+* [Entity OptionSet](Entity-OptionSet)
 * [Two Options](TwoOptions)
 * [Subgrid](Subgrid)
 * [Chart](Chart)
