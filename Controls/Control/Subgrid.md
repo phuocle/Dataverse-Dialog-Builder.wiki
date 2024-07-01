@@ -1,5 +1,3 @@
-Render ```Subgrid``` control on the dialog
-
 # Dialog UI
 ![subgrid](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/subgrid.png)
 
@@ -14,7 +12,7 @@ Render ```Subgrid``` control on the dialog
 ```1```|Type||```Subgrid```|```Dataverse Dialog Builder Subgrid``` control
 ```2```|Logical Name|```x```|```string```|The ```logical name``` of the control
 ```3```|Label||```string```|The text you want to display
-```4```|Entity Logical Name|```x```|```string```|Select primary entity of subgrid
+```4```|Entity Logical Name|```x```|```string```|Select primary ```entity logical name``` of subgrid
 ```5```|View(s)|```x```|```string```|Select views of subgrid
 ```6```|Records Per Page|```x```|```int```|How many records per page
 ```7```|Contextual?||```boolean```|
@@ -22,4 +20,3 @@ Render ```Subgrid``` control on the dialog
 ```9```|View Picker?||```boolean```|
 ```10```|Rows|```x```|```int```|How many rows control render
 ```11```|Visible||```boolean```|```show``` or ```hide``` control
-
