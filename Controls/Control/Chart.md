@@ -1,5 +1,3 @@
-Render ```Chart``` control on the dialog
-
 # Dialog UI
 ![chart](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/chart.png)
 
