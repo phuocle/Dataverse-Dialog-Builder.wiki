@@ -15,8 +15,8 @@
 ```4```|Entity Logical Name|```x```|```string```|Select primary ```entity logical name``` of subgrid
 ```5```|View(s)|```x```|```string```|Select views of subgrid
 ```6```|Records Per Page|```x```|```int```|How many records per page
-```7```|Contextual?||```boolean```|
-```8```|Quick Find?||```boolean```|
-```9```|View Picker?||```boolean```|
+```7```|Contextual?||```boolean```|```show``` or ```hide``` context menu
+```8```|Quick Find?||```boolean```|```show``` or ```hide``` quick find
+```9```|View Picker?||```boolean```|```show``` or ```hide``` view picker
 ```10```|Rows|```x```|```int```|How many rows control render
 ```11```|Visible||```boolean```|```show``` or ```hide``` control
