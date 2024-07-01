@@ -16,8 +16,8 @@
 ```5```|Is Dynamic?||```boolean```|```true``` if you want add dynamic OptionSet on the ```OnLoad``` event, otherwise ```false``` that allow you select ```local``` or ```global``` OptionSet
 ```6```|Logical Type||```string```|Select ```local``` or ```global``` Logical Type
 ```7```|Local Entity Logical Name|```x```|```string```|Select ```entity``` ```logical name```
-```8```|Logical OptionSet|```x```|```string```|Select ```local``` ```logical OptionSet name```
-```9```|Default Value||```string```|Select ```default``` value if need
+```8```|Logical OptionSet|```x```|```string```|Select ```local``` ```logical name``` OptionSet
+```9```|Default Value||```string```|```Default``` value when ```OptionSet``` load
 ```10```|Required||```boolean```|```show``` or ```hide``` required field
 ```11```|Disabled||```boolean```|```lock``` or ```unlock``` control
 ```12```|Visible||```boolean```|```show``` or ```hide``` control
