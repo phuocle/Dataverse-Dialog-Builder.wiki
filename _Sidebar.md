@@ -23,7 +23,7 @@
         * [Button](Button)
         * [TextBox](Textbox)
         * [TextArea](Textarea)
-        * [Rich TextBox](RichTextbox)
+        * [Rich TextBox](RichTextBox)
         * [Datetime](Datetime)
         * [Number](Number)
         * [Lookup](Lookup)
