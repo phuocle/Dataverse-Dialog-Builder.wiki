@@ -1,5 +1,5 @@
-* Each ```Tab```, you can add only 1 ```TabHeader``` and only 1 ```TabFooter```
-* Each ```Tab```, you can add maximun 3 ```Section```
+* Each ```Tab```, you can add only ```1``` ```TabHeader``` and only ```1``` ```TabFooter```
+* Each ```Tab```, you can add maximun ```3``` ```Section```
 >Section = column\
 >1 section = 1 column with width 100%\
 >2 sections = 2 columns with width for each column 50%\

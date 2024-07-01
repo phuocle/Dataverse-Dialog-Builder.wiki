@@ -36,6 +36,6 @@
 ```2```|Logical Name|```x```|```string```|The ```logical name``` of the control
 ```3```|Label||```string```|The text you want to display
 ```4```|Label Width|```x```|```int```|The width of label
-```5```|Label Alignment|```x```|```string```|<ul><li>```Left```</li><li>```Center```</li><li>```Right```</li>
-```6```|Label Position|```x```|```string```|<ul><li>```Left```</li><li>```Top```</li>
+```5```|Label Alignment|```x```|```string```|Supported ```3``` types: <ul><li>```Left```</li><li>```Center```</li><li>```Right```</li>
+```6```|Label Position|```x```|```string```|Supported ```2``` <ul><li>```Left```</li><li>```Top```</li>
 ```7```|Visible||```boolean```|```show``` or ```hide``` control
