@@ -12,7 +12,7 @@ The following table list ```control``` you can drag'n'drop to ```Dataverse Dialo
 ||[Parameter](Parameter)
 ||[Event](Event)
 ||[JavaScript](JavaScript)
-|[Header](Header)|||||Only ```1``` ```header``` per ```dialog```, ```can delete```
+|[Header](Header)|||||Only ```1``` ```Header``` per ```dialog```, ```can delete```
 ||[Label](Label)
 |[Tabs](Tabs)|||||```cannot delete``` or ```add new```
 ||[Tab](Tab)||||<ul><li>Can ```add multiple tab``` to ```dialog```</li><li>```First tab``` display when ```dialog``` ```load```</li><li>```Other tab``` need use [move to another tab](moveTo) function to display</li></ul>
@@ -43,5 +43,5 @@ The following table list ```control``` you can drag'n'drop to ```Dataverse Dialo
 |||||[Upload](Upload)
 |||[TabFooter](TabFooter)|||Only ```1``` ```tabfooter``` per ```tab```
 ||||[Button](Button)
-|[Footer](Footer)|||||Only ```1``` ```footer``` per ```dialog```, ```can delete```
+|[Footer](Footer)|||||Only ```1``` ```Footer``` per ```dialog```, ```can delete```
 ||[Button](Button)

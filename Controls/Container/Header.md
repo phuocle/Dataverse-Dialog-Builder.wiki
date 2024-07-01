@@ -1,4 +1,4 @@
-Only ```1``` ```header``` per dialog, ```can delete```
+Only ```1``` ```Header``` per dialog, ```can delete```
 
 # Virtual UI
 * Used by ```Dataverse Dialog Builder```
