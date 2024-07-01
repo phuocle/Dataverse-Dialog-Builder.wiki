@@ -21,7 +21,7 @@
     * [Controls](Controls)
         * [Label](Label)
         * [Button](Button)
-        * [TextBox](Textbox)
+        * [TextBox](TextBox)
         * [TextArea](Textarea)
         * [Rich TextBox](RichTextBox)
         * [DateTime](DateTime)

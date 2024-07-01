@@ -44,8 +44,8 @@ var FindUserId = (function () {
 |```8```|[Label](Label)|![08](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/08.png)
 |```9```|[Tab](Tab)|![09](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/09.png)
 |```10```|[Section](Section)|![10](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/10.png)
-|```11```|[Textbox](Textbox)|![11](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/11.png)
-|```12```|[Textbox](Textbox)|![12](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/12.png)
+|```11```|[TextBox](TextBox)|![11](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/11.png)
+|```12```|[TextBox](TextBox)|![12](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/12.png)
 |```13```|[Button](Button)|![13](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/13.png)
 |```14```|[Button](Button)|![14](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/images/examples/1/14.png)
 

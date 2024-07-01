@@ -4,9 +4,9 @@
 # Droppable
 * [Label](Label)
 * [Button](Button)
-* [Textbox](Textbox)
+* [TextBox](TextBox)
 * [Textarea](Textarea)
-* [Rich Textbox](RichTextBox)
+* [Rich TextBox](RichTextBox)
 * [DateTime](DateTime)
 * [Number](Number)
 * [Lookup](Lookup)
