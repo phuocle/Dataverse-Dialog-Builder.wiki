@@ -24,7 +24,7 @@ The following table list ```control``` you can drag'n'drop to ```Dataverse Dialo
 |||||[Button](Button)
 |||||[TextBox](TextBox)
 |||||[TextArea](Textarea)
-|||||[Rich TextBox](RichTextBox)
+|||||[Rich TextBox](Rich-TextBox)
 |||||[DateTime](DateTime)
 |||||[Number](Number)
 |||||[Lookup](Lookup)
