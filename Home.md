@@ -5,8 +5,3 @@ If you are a ```Microsoft Dataverse developer```, especially when working on mod
 
 With ```Dataverse Dialog Builder```, you can build these ```dialog``` as picture below\
 ![production](https://github.com/phuocle/Dataverse-Dialog-Builder/blob/main/DataverseDialogBuilder.Others/images/production.gif)
-
-
-* [HowTos](HowTos)
-* [Examples](Examples)
-* [Controls](Controls)
