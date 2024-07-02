@@ -32,3 +32,5 @@
 ```21```|Disabled||```boolean```|```lock``` or ```unlock``` control
 ```22```|Visible||```boolean```|```show``` or ```hide``` control
 
+# Note
+* By default, the ```Lookup``` control only supports up to ```five entities```. If you need more, you can ```contribute``` to this repository yourself.

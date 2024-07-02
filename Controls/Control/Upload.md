@@ -17,5 +17,3 @@
 
 # Note
 * Use ```getValue``` function from ```formContext``` with the ```logical name``` will return ```base64 string``` for uploaded file
-* Parameter ```output``` ```Parameter Attachment File Name (SafeString)``` return the uploaded file name
-* Parameter ```output``` ```Parameter Uploaded File Size (Integer)``` return the uploaded file size

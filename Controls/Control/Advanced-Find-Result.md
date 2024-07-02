@@ -17,3 +17,10 @@
 ```6```|Parameter Selected Records (SafeString)|```x```|```Parameter```|**```output```**, return ```selected records``` by ```Advanced Find Result``` control
 ```7```|Rows|```x```|```int```|How many rows control render
 ```8```|Visible||```boolean```|```show``` or ```hide``` control
+# Note
+* If you ```dynamic``` change the parameter ```input``` ```Parameter Entity Logical Name (SafeString)``` after the control ```render```, subgrid ```cannot``` refresh to correct new entity. You can use the following tips hereby to refresh subgrid
+```js
+formContext.getControl(`pl_advfind_and_result1`).setVisible(false);
+setTimeout(function () {
+    formContext.getControl(`pl_advfind_and_result1`).setVisible(true);
+}, 1000);

@@ -16,3 +16,6 @@
 ```5```|Required||```boolean```|```show``` or ```hide``` required field
 ```6```|Disabled||```boolean```|```lock``` or ```unlock``` control
 ```7```|Visible||```boolean```|```show``` or ```hide``` control
+
+# Note
+* When using the ```DateTime Type``` equal to ```Time```, ensure that you use the ```setValue``` function from ```formContext``` with the default ```Date``` value for the control. If not, the control will render the correct value initially, but when the user selects a value, it will automatically clear.

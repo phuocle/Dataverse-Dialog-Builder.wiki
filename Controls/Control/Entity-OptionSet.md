@@ -16,3 +16,6 @@
 ```5```|Required||```boolean```|```show``` or ```hide``` required field
 ```6```|Disabled||```boolean```|```lock``` or ```unlock``` control
 ```7```|Visible||```boolean```|```show``` or ```hide``` control
+
+# Note
+* In certain cases, the control may not render the correct entities. If you encounter this issue, consider using an ```OptionSet``` control with dynamic options. During the form load event, retrieve entities and add the relevant entities to the ```OptionSet``` control

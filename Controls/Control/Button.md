@@ -16,3 +16,6 @@
 ```4```|Disabled||```boolean```|```lock``` or ```unlock``` control
 ```5```|Visible||```boolean```|```show``` or ```hide``` control
 ```6```|On Click|```x```|```event```|Trigger an ```Event``` when button click
+
+# Note
+* The ```leftmost``` button will be selected by default
