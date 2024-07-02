@@ -29,7 +29,7 @@ The following table list ```control``` you can drag'n'drop to ```Dataverse Dialo
 |||||[Number](Number)
 |||||[Lookup](Lookup)
 |||||[Regarding](Regarding)
-|||||[Multiselect Lookup](MultiselectLookup)
+|||||[Multiselect Lookup](Multiselect-Lookup)
 |||||[Iframe](Iframe)
 |||||[Dropdown](Dropdown)
 |||||[OptionSet](OptionSet)

@@ -28,7 +28,7 @@
         * [Number](Number)
         * [Lookup](Lookup)
         * [Regarding](Regarding)
-        * [Multiselect Lookup](MultiselectLookup)
+        * [Multiselect Lookup](Multiselect-Lookup)
         * [Iframe](Iframe)
         * [Dropdown](Dropdown)
         * [OptionSet](OptionSet)
