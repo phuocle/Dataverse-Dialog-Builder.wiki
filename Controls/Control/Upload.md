@@ -14,3 +14,8 @@
 ```3```|Parameter Attachment File Name (SafeString)|```x```|```Parameter```|**```output```**, return ```File Name``` by ```Upload``` control
 ```4```|Parameter Uploaded File Size (Integer)|```x```|```Parameter```|**```output```**, return ```File Size``` by ```Upload``` control
 ```5```|Visible||```boolean```|```show``` or ```hide``` control
+
+# Note
+* Use ```getValue``` function from ```formContext``` with the ```logical name``` will return ```base64 string``` for uploaded file
+* Parameter ```output``` ```Parameter Attachment File Name (SafeString)``` return the uploaded file name
+* Parameter ```output``` ```Parameter Uploaded File Size (Integer)``` return the uploaded file size
