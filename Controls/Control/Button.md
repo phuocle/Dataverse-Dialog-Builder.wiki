@@ -8,7 +8,7 @@
 # Properties
 ![button_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/button_properties.png)
 
-|#|Name|Required?|Type|Description
+|**#**|**Name**|**Required?**|**Type**|**Description**
 |:-: |:- |:-: |:-: |:-
 ```1```|Type||```Button```|```Dataverse Dialog Builder Button``` control
 ```2```|Logical Name|```x```|```string```|The ```logical name``` of the control

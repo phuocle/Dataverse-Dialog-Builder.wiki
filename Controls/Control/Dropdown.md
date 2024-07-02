@@ -7,7 +7,7 @@
 # Properties
 ![dropdown_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/dropdown_properties.png)
 
-|#|Name|Required?|Type|Description
+|**#**|**Name**|**Required?**|**Type**|**Description**
 |:-: |:- |:-: |:-: |:-
 ```1```|Type||```Dropdown```|```Dataverse Dialog Builder Dropdown``` control
 ```2```|Logical Name|```x```|```string```|The ```logical name``` of the control

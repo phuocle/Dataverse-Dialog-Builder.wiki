@@ -8,7 +8,7 @@ An event bind with [Button](Button) ```OnClick``` or [Metadata](Metadata) ```OnL
 # Properties
 ![event_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Metadata/images/event_properties.png)
 
-|#|Name|Required?|Type|Description
+|**#**|**Name**|**Required?**|**Type**|**Description**
 |:-: |:- |:-: |:-: |:-
 ```1```|Type||```Event```|```Dataverse Dialog Builder Event``` control
 ```2```|Event Type|```x```|```string```|Supported ```2``` types<ul><li>```OnClick```</li><li>```OnLoad```</li></ul>

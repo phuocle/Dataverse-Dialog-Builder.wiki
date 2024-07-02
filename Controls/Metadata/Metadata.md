@@ -11,7 +11,7 @@ Contains ```virtual UI``` used by ```Dataverse Dialog Builder```, ```cannot dele
 # Properties
 ![metadata_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Metadata/images/metadata_properties.png)
 
-|#|Name|Required?|Type|Description
+|**#**|**Name**|**Required?**|**Type**|**Description**
 |:-: |:- |:-: |:-: |:-
 ```1```|Type||```Metadata```|```Dataverse Dialog Builder Metadata``` control
 ```2```|Logical Name|```x```|```string```|The ```logical name``` of the control<br/>Use with [openDialog](openDialog) function to show dialog

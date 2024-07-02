@@ -7,7 +7,7 @@
 # Properties
 ![number_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/number_properties.png)
 
-|#|Name|Required?|Type|Description
+|**#**|**Name**|**Required?**|**Type**|**Description**
 |:-: |:- |:-: |:-: |:-
 ```1```|Type||```Number```|```Dataverse Dialog Builder Number``` control
 ```2```|Logical Name|```x```|```string```|The ```logical name``` of the control

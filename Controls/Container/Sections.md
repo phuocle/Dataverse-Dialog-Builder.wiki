@@ -12,6 +12,6 @@ Contains ```1```, ```2```, or ```3``` ```Section```
 # Properties
 ![sections_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Container/images/sections_properties.png)
 
-|#|Name|Required?|Type|Description
+|**#**|**Name**|**Required?**|**Type**|**Description**
 |:-: |:- |:-: |:-: |:-
 ```1```|Type||```Sections```|```Dataverse Dialog Builder Sections``` control

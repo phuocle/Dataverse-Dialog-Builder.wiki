@@ -9,7 +9,7 @@ The parameter you can pass to dialog when you use the function [openDialog](open
 # Properties
 ![parameter_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Metadata/images/parameter_properties.png)
 
-|#|Name|Required?|Type|Description
+|**#**|**Name**|**Required?**|**Type**|**Description**
 |:-: |:- |:-: |:-: |:-
 ```1```|Type||```Parameter```|```Dataverse Dialog Builder Parameter``` control
 ```2```|Logical Name|```x```|```string```|The ```logical name``` of the control

@@ -30,7 +30,7 @@
 # Properties
 ![section_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Container/images/section_properties.png)
 
-|#|Name|Required?|Type|Description
+|**#**|**Name**|**Required?**|**Type**|**Description**
 |:-: |:- |:-: |:-: |:-
 ```1```|Type||```Section```|```Dataverse Dialog Builder Section``` control
 ```2```|Logical Name|```x```|```string```|The ```logical name``` of the control

@@ -7,7 +7,7 @@
 # Properties
 ![datetime_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/datetime_properties.png)
 
-|#|Name|Required?|Type|Description
+|**#**|**Name**|**Required?**|**Type**|**Description**
 |:-: |:- |:-: |:-: |:-
 ```1```|Type||```DateTime```|```Dataverse Dialog Builder DateTime``` control
 ```2```|Logical Name|```x```|```string```|The ```logical name``` of the control

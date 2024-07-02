@@ -12,6 +12,6 @@ Only ```1``` ```Footer``` per dialog, ```can delete```
 # Properties
 ![footer_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Container/images/footer_properties.png)
 
-|#|Name|Required?|Type|Description
+|**#**|**Name**|**Required?**|**Type**|**Description**
 |:-: |:- |:-: |:-: |:-
 ```1```|Type||```Footer```|```Dataverse Dialog Builder Footer``` control

@@ -12,6 +12,6 @@ Only ```1``` ```Header``` per dialog, ```can delete```
 # Properties
 ![header_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Container/images/header_properties.png)
 
-|#|Name|Required?|Type|Description
+|**#**|**Name**|**Required?**|**Type**|**Description**
 |:-: |:- |:-: |:-: |:-
 ```1```|Type||```Header```|```Dataverse Dialog Builder Header``` control

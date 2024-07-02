@@ -9,7 +9,7 @@ The ```Advanced Find And Result``` control is a combination of the ```Advanced F
 # Properties
 ![advfindandresult_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/advfindandresult_properties.png)
 
-|#|Name|Required?|Type|Description
+|**#**|**Name**|**Required?**|**Type**|**Description**
 |:-: |:- |:-: |:-: |:-
 ```1```|Type||```AdvancedFindAndResult```|```Dataverse Dialog Builder AdvancedFindAndResult``` control
 ```2```|Logical Name|```x```|```string```|The ```logical name``` of the control

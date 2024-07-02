@@ -7,7 +7,7 @@
 # Properties
 ![multiselectlookup_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/multiselectlookup_properties.png)
 
-|#|Name|Required?|Type|Description
+|**#**|**Name**|**Required?**|**Type**|**Description**
 |:-: |:- |:-: |:-: |:-
 ```1```|Type||```MultiselectLookup```|```Dataverse Dialog Builder MultiselectLookup``` control
 ```2```|Logical Name|```x```|```string```|The ```logical name``` of the control

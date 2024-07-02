@@ -7,7 +7,7 @@
 # Properties
 ![upload_properties](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/upload_properties.png)
 
-|#|Name|Required?|Type|Description
+|**#**|**Name**|**Required?**|**Type**|**Description**
 |:-: |:- |:-: |:-: |:-
 ```1```|Type||```Upload```|```Dataverse Dialog Builder Upload``` control
 ```2```|Logical Name|```x```|```string```|The ```logical name``` of the control
