@@ -23,7 +23,7 @@ The following table list ```control``` you can drag'n'drop to ```Dataverse Dialo
 |||||[Label](Label)
 |||||[Button](Button)
 |||||[TextBox](TextBox)
-|||||[TextArea](Textarea)
+|||||[TextArea](TextArea)
 |||||[Rich TextBox](Rich-TextBox)
 |||||[DateTime](DateTime)
 |||||[Number](Number)

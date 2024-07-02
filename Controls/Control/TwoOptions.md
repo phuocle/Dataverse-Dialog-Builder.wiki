@@ -1,4 +1,4 @@
-# UI
+# Dialog UI
 ![twooptions](https://github.com/phuocle/Dataverse-Dialog-Builder/wiki/Controls/Control/images/twooptions.png)
 
 # Draggable

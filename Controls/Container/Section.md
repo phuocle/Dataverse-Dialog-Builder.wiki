@@ -5,7 +5,7 @@
 * [Label](Label)
 * [Button](Button)
 * [TextBox](TextBox)
-* [Textarea](Textarea)
+* [TextArea](TextArea)
 * [Rich TextBox](Rich-TextBox)
 * [DateTime](DateTime)
 * [Number](Number)
